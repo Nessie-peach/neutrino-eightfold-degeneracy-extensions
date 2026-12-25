@@ -1,0 +1,108 @@
+PASS [NF7 p.2] NuFit7 abstract Δχ² values
+PASS [NF7 p.7] NuFit7 Table 2 sin²θ12 NO
+PASS [NF7 p.7] NuFit7 Table 2 sin²θ23 NO
+PASS [NF7 p.7] NuFit7 Table 2 sin²θ13 NO
+PASS [NF7 p.7] NuFit7 Table 2 δCP NO IC23
+PASS [NF7 p.7] NuFit7 Table 2 Δm²3ℓ NO IC23
+PASS [NF7 p.7] NuFit7 Table 2 Δm²3ℓ NO tables
+PASS [NF7 p.7] NuFit7 Table 2 sin²θ13 NO tables
+PASS [NF7 p.13] NuFit7 Eq. (3.1) JUNO-only Δm²21
+PASS [NF7 p.13] NuFit7 Eq. (3.1) JUNO-only sin²θ12
+PASS [NF7 p.14] NuFit7 Eq. (3.2) JUNO vs SK-reactor χ²PG
+PASS [NF7 p.14] NuFit7 Eq. (3.2) p-value
+PASS [NF7 p.14] NuFit7 solar-reactor tension
+PASS [NF7 p.14] NuFit7 SK-reactor removal shift
+PASS [NF7 p.14] NuFit7 reactor tension interpretation
+PASS [NF7 p.17] NuFit7 IO CP conservation exclusion
+PASS [NF7 p.17] NuFit7 T2K-NOvA compatibility p-value
+PASS [NF7 p.17] NuFit7 IO octant
+PASS [NF7 p.18] NuFit7 LBL appearance IO preference
+PASS [NF7 p.20] NuFit7 Eq. (5.1)
+PASS [NF7 p.21] NuFit7 Eq. (5.2)
+PASS [NF7 p.22] NuFit7 R NO
+PASS [NF7 p.22] NuFit7 R IO
+PASS [NF7 p.24] NuFit7 Table 4 ATM tables total
+PASS [NF7 p.24] NuFit7 Table 4 intrinsic
+PASS [NF7 p.24] NuFit7 Table 4 synergy
+PASS [NF7 p.26] NuFit7 Eq. (5.7) IC23
+PASS [NF7 p.26] NuFit7 Eq. (5.7) tables
+PASS [NF7 p.26] NuFit7 SK I-VI preliminary
+PASS [NF7 p.26] NuFit7 SK I-V table
+PASS [NF7 p.27] NuFit7 atmospheric contribution
+PASS [NF7 p.27] NuFit7 JUNO contribution
+PASS [NF7 p.29] NuFit7 KATRIN bound
+PASS [NF7 p.30] NuFit7 KamLAND-Zen
+PASS [NF7 p.31] NuFit7 relative 3σ precision
+PASS [NF7 p.31] NuFit7 Eq. (6.9)
+PASS [NF7 p.31] NuFit7 IO CP conservation significance
+PASS [B26 p.1] Beccaria Δχ² MO
+PASS [B26 p.1] Beccaria nominal significance
+PASS [B26 p.11] Beccaria NO δCP
+PASS [B26 p.11] Beccaria IO δCP
+PASS [B26 p.11] Beccaria IO maximal CPV exclusion
+PASS [B26 p.11] Beccaria CP conservation exclusion
+PASS [B26 p.13] Beccaria precision improvement
+PASS [B26 p.13] Beccaria previous MO significance
+PASS [B26 p.13] Beccaria δCP excluded fraction NO
+PASS [B26 p.13] Beccaria IO CP conservation summary
+PASS [B26 p.14] Beccaria Table I sin²θ23 NO
+PASS [B26 p.14] Beccaria Table I |Δm²31| NO
+PASS [B26 p.14] Beccaria Table I δCP NO
+PASS [JUNO26 p.3] JUNO exposure
+PASS [JUNO26 p.3] JUNO IBD candidates
+PASS [JUNO26 p.3] JUNO sin²θ12
+PASS [JUNO26 p.3] JUNO Δm²21
+PASS [JUNO26 p.3] JUNO Δm²31 NO
+PASS [JUNO26 p.3] JUNO Δm²31 IO
+PASS [JUNO26 p.3] JUNO Bayes factor
+PASS [JUNO26 p.4] JUNO first measurement of Δm²31
+PASS [JUNO26 p.10] JUNO Δχ²
+PASS [JUNO26 p.10] JUNO p-value
+PASS [JUNO26 p.10] JUNO one-sided significance
+PASS [JUNO26 p.10] JUNO two-sided significance
+PASS [ATM26 p.1] ATM Δm²31
+PASS [ATM26 p.1] ATM sin²θ23
+PASS [ATM26 p.1] ATM precisions
+PASS [ATM26 p.1] ATM δCP
+PASS [ATM26 p.1] ATM ordering significance
+PASS [ATM26 p.1] ATM+JUNO Δχ²
+PASS [ATM26 p.1] ATM+JUNO significance
+PASS [ATM26 p.7] ATM goodness of fit
+PASS [ATM26 p.7] ATM GOF p-value
+PASS [ATM26 p.7] ATM PG statistic
+PASS [ATM26 p.7] ATM PG significance
+PASS [ATM26 p.8] ATM δCP=0.3π exclusion
+PASS [ATM26 p.9] ATM Δχ² IO-NO
+PASS [ATM26 p.9] ATM pIO
+PASS [ATM26 p.9] ATM central significance
+PASS [ATM26 p.12] ATM+JUNO |Δm²31| NO
+PASS [ATM26 p.12] ATM+JUNO |Δm²31| IO
+PASS [ATM26 p.12] ATM+JUNO |Δm²31| IO asymmetric error
+PASS [T2KNOvA25 p.5] T2K+NOvA Δm²32 NO
+PASS [T2KNOvA25 p.8] T2K+NOvA sin²θ23
+PASS [T2KNOvA25 p.8] T2K+NOvA octant Bayes factor
+PASS [T2KNOvA25 p.8] T2K+NOvA δCP best fit
+PASS [T2KNOvA25 p.8] T2K+NOvA δCP 3σ NO
+PASS [T2KNOvA25 p.8] T2K+NOvA δCP 3σ IO
+PASS [T2KNOvA25 p.8] T2K+NOvA ordering Bayes factor
+PASS [T2KNOvA25 p.17] T2K+NOvA Table III δCP NO
+PASS [Dolan26 p.4] Dolan Table 1 baseline T2K
+PASS [Dolan26 p.4] Dolan Table 1 baseline DUNE
+PASS [Dolan26 p.4] Dolan Table 1 Hyper-K first beam
+PASS [Dolan26 p.4] Dolan Table 1 DUNE first beam
+PASS [Dolan26 p.6] Dolan CPV discovery fraction
+PASS [Dolan26 p.7] Dolan DUNE MO time
+PASS [Dolan26 p.7] Dolan δCP precision CP conserving
+PASS [Dolan26 p.7] Dolan δCP precision maximal CPV
+PASS [Dolan26 p.8] Dolan current systematics
+PASS [Dolan26 p.9] Dolan CP conservation exclusion
+PASS [NF6 p.2] NuFit6 relative precision
+PASS [NF6 p.8] NuFit6 Table 1 sin²θ23 NO
+PASS [NF6 p.8] NuFit6 Table 1 Δm²3ℓ NO
+PASS [NF6 p.25] NuFit6 MO summary
+PASS [BMV02 p.1] BMV02 abstract degeneracies
+PASS [BMV02 p.23] BMV02 baseline criterion
+PASS [DUNE25 p.2] DUNE Phase I beam power
+PASS [DUNE25 p.2] DUNE Phase II FD mass
+
+106/106 claims verified

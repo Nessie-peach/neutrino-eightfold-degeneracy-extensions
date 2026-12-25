@@ -1,0 +1,84 @@
+{
+  "article": "neutrino-oscillation-status-2026-12.md",
+  "manifest_sources": 9,
+  "page_counts_source": "pdfinfo",
+  "manifest_page_mismatches": [],
+  "citation_instances": 240,
+  "total_page_refs": 337,
+  "out_of_range_count": 0,
+  "out_of_range": [],
+  "per_reference": {
+    "BMV02": {
+      "pdf_pages": 35,
+      "citation_instances": 11,
+      "page_refs": 11,
+      "min_page_used": 1,
+      "max_page_used": 23,
+      "unique_pages_used": 5
+    },
+    "NF6": {
+      "pdf_pages": 34,
+      "citation_instances": 4,
+      "page_refs": 4,
+      "min_page_used": 2,
+      "max_page_used": 24,
+      "unique_pages_used": 3
+    },
+    "NF7": {
+      "pdf_pages": 48,
+      "citation_instances": 99,
+      "page_refs": 127,
+      "min_page_used": 2,
+      "max_page_used": 32,
+      "unique_pages_used": 20
+    },
+    "B26": {
+      "pdf_pages": 17,
+      "citation_instances": 46,
+      "page_refs": 53,
+      "min_page_used": 1,
+      "max_page_used": 14,
+      "unique_pages_used": 6
+    },
+    "JUNO26": {
+      "pdf_pages": 13,
+      "citation_instances": 11,
+      "page_refs": 16,
+      "min_page_used": 3,
+      "max_page_used": 10,
+      "unique_pages_used": 4
+    },
+    "ATM26": {
+      "pdf_pages": 37,
+      "citation_instances": 32,
+      "page_refs": 62,
+      "min_page_used": 1,
+      "max_page_used": 12,
+      "unique_pages_used": 10
+    },
+    "T2KNOvA25": {
+      "pdf_pages": 25,
+      "citation_instances": 11,
+      "page_refs": 18,
+      "min_page_used": 1,
+      "max_page_used": 17,
+      "unique_pages_used": 9
+    },
+    "Dolan26": {
+      "pdf_pages": 10,
+      "citation_instances": 24,
+      "page_refs": 44,
+      "min_page_used": 1,
+      "max_page_used": 9,
+      "unique_pages_used": 7
+    },
+    "DUNE25": {
+      "pdf_pages": 13,
+      "citation_instances": 2,
+      "page_refs": 2,
+      "min_page_used": 2,
+      "max_page_used": 2,
+      "unique_pages_used": 1
+    }
+  }
+}

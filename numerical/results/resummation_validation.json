@@ -1,0 +1,404 @@
+{
+  "scope": "Validation of finalized spec 05: 1-2 solar-matter resummation with complete s13 linear coupling (including O(alpha s13)) and exact Schr final-state phase, against literal BMV Eqs.(9)-(16) and independent 3x3 exact diagonalization.",
+  "constants": {
+    "phase_coeff": 1.27,
+    "matter_coeff": 0.000152,
+    "dm21_eV2": 5e-05,
+    "dm31_abs_eV2": 0.003,
+    "sin2_2theta12": 0.8,
+    "sin2_2theta13": 0.01,
+    "theta23_rad": 0.7853981633974483,
+    "deltas_rad": [
+      0.0,
+      1.5707963267948966,
+      3.141592653589793,
+      4.71238898038469
+    ]
+  },
+  "grid": {
+    "E_GeV": [
+      0.5,
+      20.0
+    ],
+    "L_km": [
+      100.0,
+      4000.0
+    ],
+    "spacing": "geometric",
+    "benchmark_n": 200
+  },
+  "acceptance": {
+    "threshold_abs_diff": 0.0005,
+    "full_200x200_fixed_four_delta_max_abs_diff": 0.00035166214422902367,
+    "full_200x200_fixed_four_delta_pass": true,
+    "full_200x200_continuous_delta_max_abs_diff": 0.0003669098471598247,
+    "full_200x200_continuous_delta_pass": true,
+    "four_delta_50x50_max_abs_diff": 0.00035071526969989233,
+    "four_delta_50x50_pass": true,
+    "continuous_delta_50x50_max_abs_diff": 0.00036667871418815057,
+    "continuous_delta_50x50_pass": true
+  },
+  "full_grid_200x200": {
+    "n_points": 200,
+    "grid_points": 40000,
+    "fixed_four_delta": {
+      "max_abs_diff": 0.00035166214422902367,
+      "max_relative_floor_1e-12": 6.594568701466122,
+      "max_relative_P_ge_1e-3": 0.0609296293341189,
+      "max_relative_P_ge_1e-2": 0.026615360833836095,
+      "worst_point": {
+        "channel": "NO_nu",
+        "ordering": 1,
+        "anti": false,
+        "delta_rad": 3.141592653589793,
+        "L_km": 4000.0,
+        "E_GeV": 5.073283062801746,
+        "eta": 1.681093,
+        "P_exact": 0.02143905898715083,
+        "P_resum": 0.021790721131379854,
+        "abs_diff": 0.00035166214422902367,
+        "relative_floor_1e-12": 0.016402872180154314
+      },
+      "cells_above_threshold": 0,
+      "cells_total": 40000,
+      "cells_above_fraction": 0.0,
+      "map_max_cell": {
+        "L_km": 4000.0,
+        "E_GeV": 5.073283062801746,
+        "max_abs_diff": 0.00035166214422902367
+      }
+    },
+    "continuous_delta": {
+      "max_abs_diff": 0.0003669098471598247,
+      "max_relative_floor_1e-12": 0.05119031049198278,
+      "max_relative_P_ge_1e-3": 0.05119031049198278,
+      "max_relative_P_ge_1e-2": 0.02443385083122432,
+      "worst_point": {
+        "channel": "NO_nu",
+        "ordering": 1,
+        "anti": false,
+        "delta_star_rad": -2.4055227391487133,
+        "L_km": 4000.0,
+        "E_GeV": 5.264900885837934,
+        "eta": 1.681093,
+        "P_exact_at_delta_star": 0.022042974716086666,
+        "P_resum_at_delta_star": 0.022409884563246493,
+        "abs_diff": 0.0003669098471598247,
+        "relative_floor_1e-12": 0.01664520564422999
+      },
+      "cells_above_threshold": 0,
+      "cells_total": 40000,
+      "cells_above_fraction": 0.0,
+      "map_max_cell": {
+        "L_km": 4000.0,
+        "E_GeV": 5.264900885837934,
+        "max_abs_diff": 0.0003669098471598247
+      }
+    },
+    "threshold_abs_diff": 0.0005
+  },
+  "contract_four_delta_50x50": {
+    "overall": {
+      "resum_max_abs_diff": 0.00035071526969989233,
+      "literal_bmv_max_abs_diff": 0.025048345314690197,
+      "resum_exceed_count": 0,
+      "total_entries": 40000,
+      "resum_exceed_fraction": 0.0
+    },
+    "worst_point": {
+      "ordering": 1,
+      "anti": false,
+      "channel": "NO_nu",
+      "delta_rad": 3.141592653589793,
+      "L_km": 4000.0,
+      "E_GeV": 5.158437371109418,
+      "eta": 1.681093,
+      "P_exact": 0.021926696185856628,
+      "P_resum": 0.02227741145555652,
+      "P_literal": 0.022031327584312626
+    },
+    "channels": {
+      "NO_nu": {
+        "resum_max_abs_diff": 0.00035071526969989233,
+        "resum_exceed_count": 0,
+        "total_entries": 10000,
+        "resum_max_relative_all": 0.352924210644475,
+        "resum_max_relative_P_ge_1e-3": 0.06324486807198287,
+        "literal_bmv_max_abs_diff": 0.016486841768789694,
+        "per_delta": {
+          "0": {
+            "max_abs_resum": 0.0002496919540284498,
+            "L_km_at_max": 4000.0,
+            "E_GeV_at_max": 5.561773057938968,
+            "P_exact_at_max": 0.012850837517387121,
+            "P_resum_at_max": 0.013100529471415571,
+            "P_literal_at_max": 0.012957859049889086,
+            "max_abs_literal": 0.016486841768789694
+          },
+          "1.57079632679": {
+            "max_abs_resum": 0.00024781326385267706,
+            "L_km_at_max": 4000.0,
+            "E_GeV_at_max": 5.158437371109418,
+            "P_exact_at_max": 0.014971494594378696,
+            "P_resum_at_max": 0.015219307858231373,
+            "P_literal_at_max": 0.015245165716371504,
+            "max_abs_literal": 0.008403854724243653
+          },
+          "3.14159265359": {
+            "max_abs_resum": 0.00035071526969989233,
+            "L_km_at_max": 4000.0,
+            "E_GeV_at_max": 5.158437371109418,
+            "P_exact_at_max": 0.021926696185856628,
+            "P_resum_at_max": 0.02227741145555652,
+            "P_literal_at_max": 0.022031327584312626,
+            "max_abs_literal": 0.009662232814468166
+          },
+          "4.71238898038": {
+            "max_abs_resum": 0.00034606240748010983,
+            "L_km_at_max": 4000.0,
+            "E_GeV_at_max": 5.561773057938968,
+            "P_exact_at_max": 0.020438241031756052,
+            "P_resum_at_max": 0.020784303439236162,
+            "P_literal_at_max": 0.02044605697907684,
+            "max_abs_literal": 0.01647555627808512
+          }
+        },
+        "resum_rms_abs_diff": 4.129636369227229e-05,
+        "resum_median_abs_diff": 5.633061598503674e-06,
+        "resum_fraction_above_threshold": 0.0
+      },
+      "NO_nubar": {
+        "resum_max_abs_diff": 0.00020650052613795794,
+        "resum_exceed_count": 0,
+        "total_entries": 10000,
+        "resum_max_relative_all": 0.46180571854182184,
+        "resum_max_relative_P_ge_1e-3": 0.015634851343102874,
+        "literal_bmv_max_abs_diff": 0.02234434017468368,
+        "per_delta": {
+          "0": {
+            "max_abs_resum": 0.00017258567375309786,
+            "L_km_at_max": 4000.0,
+            "E_GeV_at_max": 0.5812463089880819,
+            "P_exact_at_max": 0.04765860692791148,
+            "P_resum_at_max": 0.047486021254158385,
+            "P_literal_at_max": 0.05301031047939442,
+            "max_abs_literal": 0.02214413462397783
+          },
+          "1.57079632679": {
+            "max_abs_resum": 0.00020650052613795794,
+            "L_km_at_max": 4000.0,
+            "E_GeV_at_max": 0.5,
+            "P_exact_at_max": 0.03450643046721142,
+            "P_resum_at_max": 0.03429992994107346,
+            "P_literal_at_max": 0.04817152333317536,
+            "max_abs_literal": 0.02234434017468368
+          },
+          "3.14159265359": {
+            "max_abs_resum": 0.0001178336054800666,
+            "L_km_at_max": 4000.0,
+            "E_GeV_at_max": 0.5390947546526871,
+            "P_exact_at_max": 0.01832090518487057,
+            "P_resum_at_max": 0.018203071579390502,
+            "P_literal_at_max": 0.024353913560600002,
+            "max_abs_literal": 0.015340096102769193
+          },
+          "4.71238898038": {
+            "max_abs_resum": 0.00012455244585451997,
+            "L_km_at_max": 3191.35183137908,
+            "E_GeV_at_max": 0.5,
+            "P_exact_at_max": 0.04058382010149412,
+            "P_resum_at_max": 0.04070837254734864,
+            "P_literal_at_max": 0.05045449480341809,
+            "max_abs_literal": 0.0189815444816852
+          }
+        },
+        "resum_rms_abs_diff": 1.4314761038423626e-05,
+        "resum_median_abs_diff": 2.2051882495016092e-06,
+        "resum_fraction_above_threshold": 0.0
+      },
+      "IO_nu": {
+        "resum_max_abs_diff": 0.00021529948865207926,
+        "resum_exceed_count": 0,
+        "total_entries": 10000,
+        "resum_max_relative_all": 0.18396776034763723,
+        "resum_max_relative_P_ge_1e-3": 0.015218265144023344,
+        "literal_bmv_max_abs_diff": 0.015603001397986892,
+        "per_delta": {
+          "0": {
+            "max_abs_resum": 0.00018178318724731274,
+            "L_km_at_max": 4000.0,
+            "E_GeV_at_max": 0.5,
+            "P_exact_at_max": 0.05217241584975375,
+            "P_resum_at_max": 0.05199063266250644,
+            "P_literal_at_max": 0.05060083364754793,
+            "max_abs_literal": 0.011602328695322517
+          },
+          "1.57079632679": {
+            "max_abs_resum": 0.00013040460335129317,
+            "L_km_at_max": 2745.2663200004226,
+            "E_GeV_at_max": 0.5,
+            "P_exact_at_max": 0.037966647751371235,
+            "P_resum_at_max": 0.03809705235472253,
+            "P_literal_at_max": 0.03307560904563327,
+            "max_abs_literal": 0.009075477153631495
+          },
+          "3.14159265359": {
+            "max_abs_resum": 0.00021529948865207926,
+            "L_km_at_max": 4000.0,
+            "E_GeV_at_max": 0.5,
+            "P_exact_at_max": 0.07862750371197469,
+            "P_resum_at_max": 0.07884280320062677,
+            "P_literal_at_max": 0.06418799973570863,
+            "max_abs_literal": 0.01443950397626606
+          },
+          "4.71238898038": {
+            "max_abs_resum": 0.00015236022145427575,
+            "L_km_at_max": 4000.0,
+            "E_GeV_at_max": 0.5812463089880819,
+            "P_exact_at_max": 0.0651959155061039,
+            "P_resum_at_max": 0.06504355528464963,
+            "P_literal_at_max": 0.06097357659798227,
+            "max_abs_literal": 0.015603001397986892
+          }
+        },
+        "resum_rms_abs_diff": 1.5998781574929693e-05,
+        "resum_median_abs_diff": 2.223765744573133e-06,
+        "resum_fraction_above_threshold": 0.0
+      },
+      "IO_nubar": {
+        "resum_max_abs_diff": 0.000350363544688332,
+        "resum_exceed_count": 0,
+        "total_entries": 10000,
+        "resum_max_relative_all": 1.4444125398425096,
+        "resum_max_relative_P_ge_1e-3": 0.04433849498367383,
+        "literal_bmv_max_abs_diff": 0.025048345314690197,
+        "per_delta": {
+          "0": {
+            "max_abs_resum": 0.000350363544688332,
+            "L_km_at_max": 4000.0,
+            "E_GeV_at_max": 5.158437371109418,
+            "P_exact_at_max": 0.021501273264118596,
+            "P_resum_at_max": 0.02185163680880693,
+            "P_literal_at_max": 0.022031327584312626,
+            "max_abs_literal": 0.021445800118174208
+          },
+          "1.57079632679": {
+            "max_abs_resum": 0.00034293672546210213,
+            "L_km_at_max": 4000.0,
+            "E_GeV_at_max": 5.561773057938968,
+            "P_exact_at_max": 0.01984098636575486,
+            "P_resum_at_max": 0.02018392309121696,
+            "P_literal_at_max": 0.020446056979076838,
+            "max_abs_literal": 0.025048345314690197
+          },
+          "3.14159265359": {
+            "max_abs_resum": 0.0002492242052325091,
+            "L_km_at_max": 4000.0,
+            "E_GeV_at_max": 5.996645364207066,
+            "P_exact_at_max": 0.014336574245157142,
+            "P_resum_at_max": 0.014585798450389651,
+            "P_literal_at_max": 0.014634827321695056,
+            "max_abs_literal": 0.02045433581216543
+          },
+          "4.71238898038": {
+            "max_abs_resum": 0.0002515776154146613,
+            "L_km_at_max": 4000.0,
+            "E_GeV_at_max": 5.158437371109418,
+            "P_exact_at_max": 0.015083202285195945,
+            "P_resum_at_max": 0.015334779900610607,
+            "P_literal_at_max": 0.015245165716371502,
+            "max_abs_literal": 0.013163157462156704
+          }
+        },
+        "resum_rms_abs_diff": 4.000352994014108e-05,
+        "resum_median_abs_diff": 5.731699781049923e-06,
+        "resum_fraction_above_threshold": 0.0
+      }
+    },
+    "per_channel_delta_csv": "results/resummation_error_by_channel_delta.csv",
+    "summary_csv": "results/resummation_error_summary.csv"
+  },
+  "grid_refinement_max_abs_diff": {
+    "n_30x30": 0.00035091412041836356,
+    "n_50x50": 0.00035071526969989233,
+    "n_80x80": 0.00035077518646512915
+  },
+  "continuous_delta_50x50": {
+    "n_points": 50,
+    "max_continuous_delta_abs_diff": 0.00036667871418815057,
+    "worst_cell": {
+      "L_km": 4000.0,
+      "E_GeV": 5.158437371109418,
+      "eta": 1.681093
+    },
+    "worst_config": {
+      "ordering": 1,
+      "anti": false,
+      "channel": "NO_nu",
+      "L_km": 4000.0,
+      "E_GeV": 5.158437371109418,
+      "eta": 1.681093,
+      "continuous_max_abs_diff": 0.00036667871418815057
+    },
+    "exceed_count": 0,
+    "total_cells": 2500,
+    "exceed_fraction": 0.0,
+    "harmonic_identity_residual_exact": 1.0755285551056204e-15,
+    "harmonic_identity_residual_resum": 3.469446951953614e-17
+  },
+  "limit_checks": {
+    "base_point": {
+      "L_km": 1290.0,
+      "E_GeV": 2.085948346139617,
+      "eta": 1.5122409,
+      "q13": 0.01
+    },
+    "base_max_abs_diff": 5.879558370555302e-05,
+    "s13_to_zero_sequence": {
+      "1e-02": 6.067506842847778e-05,
+      "1e-04": 4.2981567302058724e-08,
+      "1e-06": 2.218391146778173e-10,
+      "1e-08": 2.083177163755834e-12
+    },
+    "alpha_to_zero_sequence": {
+      "dm21_factor_1": 6.067506842847778e-05,
+      "dm21_factor_0.1": 4.1968624559488195e-05,
+      "dm21_factor_0.01": 4.027826504153075e-05,
+      "dm21_factor_0": 4.0092510238239065e-05
+    },
+    "matter_to_zero_sequence": {
+      "eta_1.51224": 6.067506842847778e-05,
+      "eta_0.5": 2.587795479579505e-05,
+      "eta_0.1": 1.5991722476723334e-05,
+      "eta_0": 1.3837733755471364e-05
+    },
+    "L_to_zero_sequence": {
+      "L_1290km": {
+        "max_abs_diff": 6.067506842847778e-05,
+        "max_probability": 0.010207861449478734
+      },
+      "L_500km": {
+        "max_abs_diff": 1.2574461694833845e-05,
+        "max_probability": 0.004215606086265913
+      },
+      "L_100km": {
+        "max_abs_diff": 5.555943211266385e-07,
+        "max_probability": 0.0002201087200926836
+      },
+      "L_10km": {
+        "max_abs_diff": 5.576283774081431e-09,
+        "max_probability": 2.2247647148972425e-06
+      },
+      "L_0km": {
+        "max_abs_diff": 1.370590022737083e-32,
+        "max_probability": 1.370590022737083e-32
+      }
+    },
+    "note": "s13->0 and L->0 limits match exact; alpha->0 and A->0 retain O(s13^2) truncation residuals expected from s13 first-order amplitude."
+  },
+  "residual_map_files": {
+    "csv": "results/resummation_residual_map_200x200.csv",
+    "svg": "results/figures/resummation_residual_map.svg"
+  },
+  "implementation_note": "Finalized spec 05: 1-2 block exact diagonalization plus complete s13 linear coupling including O(alpha s13) terms, with J_pm containing the Schr final-state phase exp(-i lambda_pm T). No O(s13^2) diagonal or second-order amplitude terms are included; 0/40000 full-grid cells exceed the 5e-4 threshold."
+}

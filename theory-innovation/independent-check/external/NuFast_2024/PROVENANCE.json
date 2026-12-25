@@ -1,0 +1,18 @@
+{
+  "source": "https://github.com/PeterDenton/NuFast-LBL.git",
+  "upstream_commit": "a2d1d28db2be627cbabbf7647548bb04e74e2726",
+  "upstream_commit_date": "2024-09-23T15:28:50Z",
+  "retrieved_on": "2026-12-19",
+  "citation": "Peter B. Denton and Stephen J. Parke, arXiv:2405.02400, Phys. Rev. D 110, 073005 (2024)",
+  "files": {
+    "c++/NuFast.cpp": "87a5971a9ce8a20560ad4783f616fb2a9b104da071138ae3a6e986a3bdc4275b",
+    "f/NuFast.f90": "47b1cc4106c4339de6b7b7eb6010edb6dd4386d659dcc937801b7cd70d1069eb",
+    "py/NuFast.py": "bf723465631261ef8b4d955d21fb9844e9a1b1908948b0ee219cd95afdbb6256",
+    "LICENSE": "696a4bf0dafba81eda36b0ffff1373111d55b7486995fade11c0218754423e87",
+    "Readme.md": "fcf891fad703ccbb375d8d524e3bafd17dc4853ff4666f28550b076cc5e74252"
+  },
+  "library_copies": {
+    "c++/NuFast_lib.cpp": "identical to upstream c++/NuFast.cpp except the standalone demo int main() block was removed so the translation unit can be linked into our benchmark driver",
+    "f/NuFast_lib.f90": "identical to upstream f/NuFast.f90 except the standalone demo program NuFast block was removed so the subroutines can be linked with our driver"
+  }
+}

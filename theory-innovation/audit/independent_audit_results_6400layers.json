@@ -1,0 +1,1346 @@
+{
+  "frozen_config": {
+    "fit_source": "arXiv:2612.27390v1 Table 2, with ATM-IC23",
+    "phase_constant": 1.267,
+    "matter_constant": 0.000152,
+    "ye": 0.5,
+    "n_layers": 6400,
+    "layer_convergence": [
+      3200,
+      6400
+    ],
+    "gauss_order": 4,
+    "primary_order": 4,
+    "orders": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "lambda_scaling": [
+      0.05,
+      0.1,
+      0.2,
+      0.4,
+      0.8,
+      1.0
+    ],
+    "experiments": {
+      "DUNE": {
+        "L_km": 1300.0,
+        "E_min_GeV": 0.5,
+        "E_max_GeV": 5.0,
+        "n_points": 91
+      },
+      "T2HK": {
+        "L_km": 295.0,
+        "E_min_GeV": 0.1,
+        "E_max_GeV": 1.5,
+        "n_points": 71
+      },
+      "JUNO": {
+        "L_km": 52.5,
+        "E_min_GeV": 0.002,
+        "E_max_GeV": 0.008,
+        "n_points": 61
+      }
+    },
+    "tolerances": {
+      "deltaA_zero_E1": 1e-10,
+      "n4_E2": 1e-06,
+      "unitarity": 1e-12
+    }
+  },
+  "params": {
+    "NO": {
+      "phase_constant": 1.267,
+      "matter_constant": 0.000152,
+      "dm21_eV2": 7.451e-05,
+      "abs_dm31_eV2": 0.002514,
+      "sin2_theta12": 0.3039,
+      "sin2_theta23": 0.48,
+      "sin2_theta13": 0.0224,
+      "delta_cp_rad": 3.612831551628262
+    },
+    "IO": {
+      "phase_constant": 1.267,
+      "matter_constant": 0.000152,
+      "dm21_eV2": 7.438e-05,
+      "abs_dm31_eV2": 0.00245162,
+      "sin2_theta12": 0.3034,
+      "sin2_theta23": 0.553,
+      "sin2_theta13": 0.02245,
+      "delta_cp_rad": 5.009094953223726
+    }
+  },
+  "prem_sha_expected": "efd8960973133957f14fadf0f98e993e0e9236b045d20dda6be61e4bb73917f45",
+  "benchmarks": {
+    "T2HK": {
+      "L_km": 295.0,
+      "E_grid_GeV": [
+        0.1,
+        0.12000000000000001,
+        0.14,
+        0.16,
+        0.18,
+        0.2,
+        0.22,
+        0.24000000000000002,
+        0.26,
+        0.28,
+        0.30000000000000004,
+        0.32,
+        0.33999999999999997,
+        0.36,
+        0.38,
+        0.4,
+        0.42000000000000004,
+        0.44000000000000006,
+        0.45999999999999996,
+        0.48,
+        0.5,
+        0.52,
+        0.54,
+        0.56,
+        0.58,
+        0.6,
+        0.62,
+        0.64,
+        0.66,
+        0.6799999999999999,
+        0.7,
+        0.72,
+        0.74,
+        0.76,
+        0.78,
+        0.8,
+        0.82,
+        0.84,
+        0.86,
+        0.88,
+        0.9,
+        0.92,
+        0.94,
+        0.96,
+        0.98,
+        1.0,
+        1.02,
+        1.04,
+        1.06,
+        1.08,
+        1.1,
+        1.12,
+        1.1400000000000001,
+        1.1600000000000001,
+        1.1800000000000002,
+        1.2000000000000002,
+        1.2200000000000002,
+        1.2400000000000002,
+        1.26,
+        1.28,
+        1.3,
+        1.32,
+        1.34,
+        1.36,
+        1.3800000000000001,
+        1.4000000000000001,
+        1.4200000000000002,
+        1.4400000000000002,
+        1.4600000000000002,
+        1.4800000000000002,
+        1.5
+      ],
+      "eta_bar": 1.2999999999999998,
+      "eta_min": 1.3,
+      "eta_max": 1.3,
+      "profile_spread": 0.0,
+      "constant_profile": true,
+      "n_layers": 6400,
+      "orderings": {
+        "NO": {
+          "nu": {
+            "e1_vs_e2_profile_effect": {
+              "max_abs_diff": 1.0597189792349582e-11,
+              "worst_E_GeV": 0.2,
+              "worst_final_index": 1,
+              "worst_initial_index": 2,
+              "P_approx_at_max": 0.9509823357987613,
+              "P_ref_at_max": 0.9509823357881642,
+              "max_rel_floor_1e-12": 1.677121229225156e-10,
+              "max_rel_P_ge_1e-3": 7.494325380273726e-11,
+              "max_rel_P_ge_1e-2": 3.104090007237672e-11
+            },
+            "sample_magnus_check": {
+              "E_GeV": 0.8,
+              "max_abs_diff_vs_E2": 2.894795514407633e-12
+            },
+            "n4_vs_E1_constant": {
+              "max_abs_diff": 0.0,
+              "worst_E_GeV": 0.1,
+              "worst_final_index": 0,
+              "worst_initial_index": 0,
+              "P_approx_at_max": 0.9344101541105635,
+              "P_ref_at_max": 0.9344101541105635,
+              "max_rel_floor_1e-12": 0.0,
+              "max_rel_P_ge_1e-3": 0.0,
+              "max_rel_P_ge_1e-2": 0.0
+            },
+            "n4_vs_E2_profile": {
+              "max_abs_diff": 1.0597189792349582e-11,
+              "worst_E_GeV": 0.2,
+              "worst_final_index": 1,
+              "worst_initial_index": 2,
+              "P_approx_at_max": 0.9509823357987613,
+              "P_ref_at_max": 0.9509823357881642,
+              "max_rel_floor_1e-12": 1.677121229225156e-10,
+              "max_rel_P_ge_1e-3": 7.494325380273726e-11,
+              "max_rel_P_ge_1e-2": 3.104090007237672e-11
+            },
+            "per_channel_max_abs_vs_E2": {
+              "00": 9.99689220293476e-12,
+              "01": 1.1836087665528794e-12,
+              "02": 5.012656956182582e-13,
+              "10": 8.169472043295656e-13,
+              "11": 9.003797707407557e-12,
+              "12": 1.0597189792349582e-11,
+              "20": 5.139014214172732e-13,
+              "21": 1.0054068688702955e-11,
+              "22": 7.966738380105198e-12
+            },
+            "unitarity_metrics": {
+              "unitarity_error": 1.9984014443252818e-15,
+              "row_sum_error": 2.220446049250313e-15,
+              "column_sum_error": 2.220446049250313e-15,
+              "probability_min": 2.7181984120034138e-05,
+              "probability_max": 0.9936724686055665
+            }
+          },
+          "nubar": {
+            "e1_vs_e2_profile_effect": {
+              "max_abs_diff": 1.0432876784705059e-11,
+              "worst_E_GeV": 1.3,
+              "worst_final_index": 0,
+              "worst_initial_index": 0,
+              "P_approx_at_max": 0.9632338541628814,
+              "P_ref_at_max": 0.9632338541524486,
+              "max_rel_floor_1e-12": 1.0612831244471064e-10,
+              "max_rel_P_ge_1e-3": 8.584590630563151e-11,
+              "max_rel_P_ge_1e-2": 3.083298557989909e-11
+            },
+            "sample_magnus_check": {
+              "E_GeV": 0.8,
+              "max_abs_diff_vs_E2": 5.431433081071191e-12
+            },
+            "n4_vs_E1_constant": {
+              "max_abs_diff": 0.0,
+              "worst_E_GeV": 0.1,
+              "worst_final_index": 0,
+              "worst_initial_index": 0,
+              "P_approx_at_max": 0.9377415974270152,
+              "P_ref_at_max": 0.9377415974270152,
+              "max_rel_floor_1e-12": 0.0,
+              "max_rel_P_ge_1e-3": 0.0,
+              "max_rel_P_ge_1e-2": 0.0
+            },
+            "n4_vs_E2_profile": {
+              "max_abs_diff": 1.0432876784705059e-11,
+              "worst_E_GeV": 1.3,
+              "worst_final_index": 0,
+              "worst_initial_index": 0,
+              "P_approx_at_max": 0.9632338541628814,
+              "P_ref_at_max": 0.9632338541524486,
+              "max_rel_floor_1e-12": 1.0612831244471064e-10,
+              "max_rel_P_ge_1e-3": 8.584590630563151e-11,
+              "max_rel_P_ge_1e-2": 3.083298557989909e-11
+            },
+            "per_channel_max_abs_vs_E2": {
+              "00": 1.0432876784705059e-11,
+              "01": 3.550007510177977e-13,
+              "02": 6.464967450270365e-13,
+              "10": 5.629802179996091e-13,
+              "11": 1.00172092842854e-11,
+              "12": 6.592837387131567e-12,
+              "20": 4.546571452657133e-13,
+              "21": 6.442513189597321e-12,
+              "22": 1.0008882611600711e-11
+            },
+            "unitarity_metrics": {
+              "unitarity_error": 2.220446049250313e-15,
+              "row_sum_error": 2.220446049250313e-15,
+              "column_sum_error": 2.220446049250313e-15,
+              "probability_min": 0.0002685287906391738,
+              "probability_max": 0.9928174774376103
+            }
+          }
+        },
+        "IO": {
+          "nu": {
+            "e1_vs_e2_profile_effect": {
+              "max_abs_diff": 1.1535550292762764e-11,
+              "worst_E_GeV": 1.0,
+              "worst_final_index": 0,
+              "worst_initial_index": 0,
+              "P_approx_at_max": 0.9460527407799605,
+              "P_ref_at_max": 0.946052740791496,
+              "max_rel_floor_1e-12": 1.2095332430697904e-10,
+              "max_rel_P_ge_1e-3": 4.883110856464922e-11,
+              "max_rel_P_ge_1e-2": 4.858400296155879e-11
+            },
+            "sample_magnus_check": {
+              "E_GeV": 0.8,
+              "max_abs_diff_vs_E2": 4.44810854816069e-12
+            },
+            "n4_vs_E1_constant": {
+              "max_abs_diff": 0.0,
+              "worst_E_GeV": 0.1,
+              "worst_final_index": 0,
+              "worst_initial_index": 0,
+              "P_approx_at_max": 0.9365376948182342,
+              "P_ref_at_max": 0.9365376948182342,
+              "max_rel_floor_1e-12": 0.0,
+              "max_rel_P_ge_1e-3": 0.0,
+              "max_rel_P_ge_1e-2": 0.0
+            },
+            "n4_vs_E2_profile": {
+              "max_abs_diff": 1.1535550292762764e-11,
+              "worst_E_GeV": 1.0,
+              "worst_final_index": 0,
+              "worst_initial_index": 0,
+              "P_approx_at_max": 0.9460527407799605,
+              "P_ref_at_max": 0.946052740791496,
+              "max_rel_floor_1e-12": 1.2095332430697904e-10,
+              "max_rel_P_ge_1e-3": 4.883110856464922e-11,
+              "max_rel_P_ge_1e-2": 4.858400296155879e-11
+            },
+            "per_channel_max_abs_vs_E2": {
+              "00": 1.1535550292762764e-11,
+              "01": 9.98895410830869e-13,
+              "02": 6.142517050555796e-13,
+              "10": 3.2022648421836664e-13,
+              "11": 5.601186181536377e-12,
+              "12": 7.845168958908744e-12,
+              "20": 6.430550536506985e-13,
+              "21": 5.217604126528386e-12,
+              "22": 5.444422690459305e-12
+            },
+            "unitarity_metrics": {
+              "unitarity_error": 1.896807285244973e-15,
+              "row_sum_error": 1.7763568394002505e-15,
+              "column_sum_error": 1.7763568394002505e-15,
+              "probability_min": 0.0007074364252355916,
+              "probability_max": 0.9961530058578973
+            }
+          },
+          "nubar": {
+            "e1_vs_e2_profile_effect": {
+              "max_abs_diff": 1.0488609980541241e-11,
+              "worst_E_GeV": 1.08,
+              "worst_final_index": 0,
+              "worst_initial_index": 0,
+              "P_approx_at_max": 0.9473175909515047,
+              "P_ref_at_max": 0.9473175909619933,
+              "max_rel_floor_1e-12": 1.2721670171885214e-10,
+              "max_rel_P_ge_1e-3": 6.282688921946258e-11,
+              "max_rel_P_ge_1e-2": 4.785306119881674e-11
+            },
+            "sample_magnus_check": {
+              "E_GeV": 0.8,
+              "max_abs_diff_vs_E2": 5.976108496952293e-12
+            },
+            "n4_vs_E1_constant": {
+              "max_abs_diff": 0.0,
+              "worst_E_GeV": 0.1,
+              "worst_final_index": 0,
+              "worst_initial_index": 0,
+              "P_approx_at_max": 0.9329259171476935,
+              "P_ref_at_max": 0.9329259171476935,
+              "max_rel_floor_1e-12": 0.0,
+              "max_rel_P_ge_1e-3": 0.0,
+              "max_rel_P_ge_1e-2": 0.0
+            },
+            "n4_vs_E2_profile": {
+              "max_abs_diff": 1.0488609980541241e-11,
+              "worst_E_GeV": 1.08,
+              "worst_final_index": 0,
+              "worst_initial_index": 0,
+              "P_approx_at_max": 0.9473175909515047,
+              "P_ref_at_max": 0.9473175909619933,
+              "max_rel_floor_1e-12": 1.2721670171885214e-10,
+              "max_rel_P_ge_1e-3": 6.282688921946258e-11,
+              "max_rel_P_ge_1e-2": 4.785306119881674e-11
+            },
+            "per_channel_max_abs_vs_E2": {
+              "00": 1.0488609980541241e-11,
+              "01": 4.71955807768154e-13,
+              "02": 4.448247326038768e-13,
+              "10": 6.224881721195175e-13,
+              "11": 5.733746810676621e-12,
+              "12": 4.502620498669785e-12,
+              "20": 2.406234933527429e-13,
+              "21": 5.79858383531473e-12,
+              "22": 4.357958438561127e-12
+            },
+            "unitarity_metrics": {
+              "unitarity_error": 2.220446049250313e-15,
+              "row_sum_error": 1.9984014443252818e-15,
+              "column_sum_error": 1.9984014443252818e-15,
+              "probability_min": 0.0004608502830744812,
+              "probability_max": 0.9958926170132092
+            }
+          }
+        }
+      },
+      "layer_convergence_single_point_NO_nu_E1GeV": 9.796607969292381e-13
+    },
+    "JUNO": {
+      "L_km": 52.5,
+      "E_grid_GeV": [
+        0.002,
+        0.0021,
+        0.0022,
+        0.0023,
+        0.0024000000000000002,
+        0.0025,
+        0.0026,
+        0.0027,
+        0.0028,
+        0.0029000000000000002,
+        0.003,
+        0.0031000000000000003,
+        0.0032,
+        0.0033,
+        0.0034000000000000002,
+        0.0035,
+        0.0036,
+        0.0037,
+        0.0038000000000000004,
+        0.0039,
+        0.004,
+        0.0041,
+        0.004200000000000001,
+        0.0043,
+        0.0044,
+        0.0045000000000000005,
+        0.0046,
+        0.0047,
+        0.0048000000000000004,
+        0.0049,
+        0.005,
+        0.0051,
+        0.0052,
+        0.0053,
+        0.0054,
+        0.0055,
+        0.005600000000000001,
+        0.0057,
+        0.0058,
+        0.005900000000000001,
+        0.006,
+        0.0061,
+        0.006200000000000001,
+        0.0063,
+        0.0064,
+        0.006500000000000001,
+        0.0066,
+        0.0067,
+        0.0068000000000000005,
+        0.0069,
+        0.007,
+        0.0071,
+        0.007200000000000001,
+        0.0073,
+        0.0074,
+        0.007500000000000001,
+        0.0076,
+        0.0077,
+        0.0078000000000000005,
+        0.0079,
+        0.008
+      ],
+      "eta_bar": 1.3000000000000003,
+      "eta_min": 1.3,
+      "eta_max": 1.3,
+      "profile_spread": 0.0,
+      "constant_profile": true,
+      "n_layers": 6400,
+      "orderings": {
+        "NO": {
+          "nu": {
+            "e1_vs_e2_profile_effect": {
+              "max_abs_diff": 7.56561480130813e-12,
+              "worst_E_GeV": 0.0058,
+              "worst_final_index": 0,
+              "worst_initial_index": 0,
+              "P_approx_at_max": 0.5197378808409422,
+              "P_ref_at_max": 0.5197378808485078,
+              "max_rel_floor_1e-12": 6.930066698565752e-11,
+              "max_rel_P_ge_1e-3": 6.930066698565752e-11,
+              "max_rel_P_ge_1e-2": 6.930066698565752e-11
+            },
+            "sample_magnus_check": {
+              "E_GeV": 0.005,
+              "max_abs_diff_vs_E2": 1.5031309530399994e-12
+            },
+            "n4_vs_E1_constant": {
+              "max_abs_diff": 0.0,
+              "worst_E_GeV": 0.002,
+              "worst_final_index": 0,
+              "worst_initial_index": 0,
+              "P_approx_at_max": 0.6271488717628986,
+              "P_ref_at_max": 0.6271488717628986,
+              "max_rel_floor_1e-12": 0.0,
+              "max_rel_P_ge_1e-3": 0.0,
+              "max_rel_P_ge_1e-2": 0.0
+            },
+            "n4_vs_E2_profile": {
+              "max_abs_diff": 7.56561480130813e-12,
+              "worst_E_GeV": 0.0058,
+              "worst_final_index": 0,
+              "worst_initial_index": 0,
+              "P_approx_at_max": 0.5197378808409422,
+              "P_ref_at_max": 0.5197378808485078,
+              "max_rel_floor_1e-12": 6.930066698565752e-11,
+              "max_rel_P_ge_1e-3": 6.930066698565752e-11,
+              "max_rel_P_ge_1e-2": 6.930066698565752e-11
+            },
+            "per_channel_max_abs_vs_E2": {
+              "00": 7.56561480130813e-12,
+              "01": 3.4260372316907706e-12,
+              "02": 4.436395695250894e-12,
+              "10": 4.0176750815135165e-12,
+              "11": 4.714562074070727e-12,
+              "12": 6.761591286874591e-12,
+              "20": 3.8872238761200606e-12,
+              "21": 5.565881089353297e-12,
+              "22": 4.399092201623489e-12
+            },
+            "unitarity_metrics": {
+              "unitarity_error": 1.7763568394002505e-15,
+              "row_sum_error": 1.9984014443252818e-15,
+              "column_sum_error": 1.7763568394002505e-15,
+              "probability_min": 0.0008515591783876984,
+              "probability_max": 0.8758007070124294
+            }
+          },
+          "nubar": {
+            "e1_vs_e2_profile_effect": {
+              "max_abs_diff": 7.302380922169505e-12,
+              "worst_E_GeV": 0.0058,
+              "worst_final_index": 1,
+              "worst_initial_index": 1,
+              "P_approx_at_max": 0.7778680136551124,
+              "P_ref_at_max": 0.7778680136624148,
+              "max_rel_floor_1e-12": 5.491431948805219e-11,
+              "max_rel_P_ge_1e-3": 5.491431948805219e-11,
+              "max_rel_P_ge_1e-2": 3.151071003235619e-11
+            },
+            "sample_magnus_check": {
+              "E_GeV": 0.005,
+              "max_abs_diff_vs_E2": 1.0458300891968975e-12
+            },
+            "n4_vs_E1_constant": {
+              "max_abs_diff": 0.0,
+              "worst_E_GeV": 0.002,
+              "worst_final_index": 0,
+              "worst_initial_index": 0,
+              "P_approx_at_max": 0.6382153361097483,
+              "P_ref_at_max": 0.6382153361097483,
+              "max_rel_floor_1e-12": 0.0,
+              "max_rel_P_ge_1e-3": 0.0,
+              "max_rel_P_ge_1e-2": 0.0
+            },
+            "n4_vs_E2_profile": {
+              "max_abs_diff": 7.302380922169505e-12,
+              "worst_E_GeV": 0.0058,
+              "worst_final_index": 1,
+              "worst_initial_index": 1,
+              "P_approx_at_max": 0.7778680136551124,
+              "P_ref_at_max": 0.7778680136624148,
+              "max_rel_floor_1e-12": 5.491431948805219e-11,
+              "max_rel_P_ge_1e-3": 5.491431948805219e-11,
+              "max_rel_P_ge_1e-2": 3.151071003235619e-11
+            },
+            "per_channel_max_abs_vs_E2": {
+              "00": 6.968869925572108e-12,
+              "01": 4.127587160951407e-12,
+              "02": 5.075273534771441e-12,
+              "10": 3.3104630148272918e-12,
+              "11": 7.302380922169505e-12,
+              "12": 5.151434834260726e-12,
+              "20": 6.781131212107994e-12,
+              "21": 6.454170531355885e-12,
+              "22": 7.018274850167927e-12
+            },
+            "unitarity_metrics": {
+              "unitarity_error": 2.220446049250313e-15,
+              "row_sum_error": 2.220446049250313e-15,
+              "column_sum_error": 2.220446049250313e-15,
+              "probability_min": 0.0008907631520418939,
+              "probability_max": 0.876329976083439
+            }
+          }
+        },
+        "IO": {
+          "nu": {
+            "e1_vs_e2_profile_effect": {
+              "max_abs_diff": 9.422795876901091e-12,
+              "worst_E_GeV": 0.002,
+              "worst_final_index": 0,
+              "worst_initial_index": 0,
+              "P_approx_at_max": 0.6698464701314862,
+              "P_ref_at_max": 0.6698464701220634,
+              "max_rel_floor_1e-12": 1.3885143351569333e-10,
+              "max_rel_P_ge_1e-3": 1.3885143351569333e-10,
+              "max_rel_P_ge_1e-2": 3.859795780110532e-11
+            },
+            "sample_magnus_check": {
+              "E_GeV": 0.005,
+              "max_abs_diff_vs_E2": 3.433475725955759e-12
+            },
+            "n4_vs_E1_constant": {
+              "max_abs_diff": 0.0,
+              "worst_E_GeV": 0.002,
+              "worst_final_index": 0,
+              "worst_initial_index": 0,
+              "P_approx_at_max": 0.6698464701314862,
+              "P_ref_at_max": 0.6698464701314862,
+              "max_rel_floor_1e-12": 0.0,
+              "max_rel_P_ge_1e-3": 0.0,
+              "max_rel_P_ge_1e-2": 0.0
+            },
+            "n4_vs_E2_profile": {
+              "max_abs_diff": 9.422795876901091e-12,
+              "worst_E_GeV": 0.002,
+              "worst_final_index": 0,
+              "worst_initial_index": 0,
+              "P_approx_at_max": 0.6698464701314862,
+              "P_ref_at_max": 0.6698464701220634,
+              "max_rel_floor_1e-12": 1.3885143351569333e-10,
+              "max_rel_P_ge_1e-3": 1.3885143351569333e-10,
+              "max_rel_P_ge_1e-2": 3.859795780110532e-11
+            },
+            "per_channel_max_abs_vs_E2": {
+              "00": 9.422795876901091e-12,
+              "01": 3.3459346404640655e-12,
+              "02": 3.026606743006255e-12,
+              "10": 2.5183466423328582e-12,
+              "11": 4.6278536558475025e-12,
+              "12": 5.770717237396639e-12,
+              "20": 3.2566171981329717e-12,
+              "21": 4.950928556013423e-12,
+              "22": 3.841371665203042e-12
+            },
+            "unitarity_metrics": {
+              "unitarity_error": 2.220446049250313e-15,
+              "row_sum_error": 1.9984014443252818e-15,
+              "column_sum_error": 2.220446049250313e-15,
+              "probability_min": 0.0017094538669596136,
+              "probability_max": 0.910684866338645
+            }
+          },
+          "nubar": {
+            "e1_vs_e2_profile_effect": {
+              "max_abs_diff": 7.2272188234023815e-12,
+              "worst_E_GeV": 0.0022,
+              "worst_final_index": 1,
+              "worst_initial_index": 2,
+              "P_approx_at_max": 0.7599529689260356,
+              "P_ref_at_max": 0.7599529689332628,
+              "max_rel_floor_1e-12": 6.8917345198077e-11,
+              "max_rel_P_ge_1e-3": 6.8917345198077e-11,
+              "max_rel_P_ge_1e-2": 4.677582999803578e-11
+            },
+            "sample_magnus_check": {
+              "E_GeV": 0.005,
+              "max_abs_diff_vs_E2": 4.511391260564324e-12
+            },
+            "n4_vs_E1_constant": {
+              "max_abs_diff": 0.0,
+              "worst_E_GeV": 0.002,
+              "worst_final_index": 0,
+              "worst_initial_index": 0,
+              "P_approx_at_max": 0.6800176087713186,
+              "P_ref_at_max": 0.6800176087713186,
+              "max_rel_floor_1e-12": 0.0,
+              "max_rel_P_ge_1e-3": 0.0,
+              "max_rel_P_ge_1e-2": 0.0
+            },
+            "n4_vs_E2_profile": {
+              "max_abs_diff": 7.2272188234023815e-12,
+              "worst_E_GeV": 0.0022,
+              "worst_final_index": 1,
+              "worst_initial_index": 2,
+              "P_approx_at_max": 0.7599529689260356,
+              "P_ref_at_max": 0.7599529689332628,
+              "max_rel_floor_1e-12": 6.8917345198077e-11,
+              "max_rel_P_ge_1e-3": 6.8917345198077e-11,
+              "max_rel_P_ge_1e-2": 4.677582999803578e-11
+            },
+            "per_channel_max_abs_vs_E2": {
+              "00": 6.740719094011638e-12,
+              "01": 4.659217456293163e-12,
+              "02": 5.870193220403053e-12,
+              "10": 6.373124250558249e-12,
+              "11": 5.241918010767677e-12,
+              "12": 7.2272188234023815e-12,
+              "20": 4.796718577892989e-12,
+              "21": 6.53999077115941e-12,
+              "22": 3.86290999188077e-12
+            },
+            "unitarity_metrics": {
+              "unitarity_error": 2.220446049250313e-15,
+              "row_sum_error": 2.220446049250313e-15,
+              "column_sum_error": 2.220446049250313e-15,
+              "probability_min": 0.0014807937530369071,
+              "probability_max": 0.910643903015802
+            }
+          }
+        }
+      },
+      "layer_convergence_single_point_NO_nu_E1GeV": 3.912314916476589e-12
+    },
+    "DUNE": {
+      "L_km": 1300.0,
+      "E_grid_GeV": [
+        0.5,
+        0.55,
+        0.6,
+        0.65,
+        0.7,
+        0.75,
+        0.8,
+        0.8500000000000001,
+        0.9,
+        0.95,
+        1.0,
+        1.05,
+        1.1,
+        1.15,
+        1.2000000000000002,
+        1.25,
+        1.3,
+        1.35,
+        1.4,
+        1.4500000000000002,
+        1.5,
+        1.55,
+        1.6,
+        1.6500000000000001,
+        1.7000000000000002,
+        1.75,
+        1.8,
+        1.85,
+        1.9000000000000001,
+        1.9500000000000002,
+        2.0,
+        2.05,
+        2.1,
+        2.1500000000000004,
+        2.2,
+        2.25,
+        2.3,
+        2.35,
+        2.4000000000000004,
+        2.45,
+        2.5,
+        2.5500000000000003,
+        2.6,
+        2.65,
+        2.7,
+        2.75,
+        2.8000000000000003,
+        2.85,
+        2.9000000000000004,
+        2.95,
+        3.0,
+        3.0500000000000003,
+        3.1,
+        3.1500000000000004,
+        3.2,
+        3.25,
+        3.3000000000000003,
+        3.35,
+        3.4000000000000004,
+        3.45,
+        3.5,
+        3.5500000000000003,
+        3.6,
+        3.6500000000000004,
+        3.7,
+        3.75,
+        3.8000000000000003,
+        3.85,
+        3.9000000000000004,
+        3.95,
+        4.0,
+        4.050000000000001,
+        4.1,
+        4.15,
+        4.2,
+        4.25,
+        4.300000000000001,
+        4.35,
+        4.4,
+        4.45,
+        4.5,
+        4.55,
+        4.6000000000000005,
+        4.65,
+        4.7,
+        4.75,
+        4.8,
+        4.8500000000000005,
+        4.9,
+        4.95,
+        5.0
+      ],
+      "eta_bar": 1.5347603095472826,
+      "eta_min": 1.3,
+      "eta_max": 1.6903797210320595,
+      "profile_spread": 0.3903797210320594,
+      "constant_profile": false,
+      "n_layers": 6400,
+      "orderings": {
+        "NO": {
+          "nu": {
+            "e1_vs_e2_profile_effect": {
+              "max_abs_diff": 0.004144887213177406,
+              "worst_E_GeV": 0.9,
+              "worst_final_index": 0,
+              "worst_initial_index": 0,
+              "P_approx_at_max": 0.9078351254597644,
+              "P_ref_at_max": 0.9119800126729418,
+              "max_rel_floor_1e-12": 0.3761536837652436,
+              "max_rel_P_ge_1e-3": 0.3497487321334039,
+              "max_rel_P_ge_1e-2": 0.11557259248389846
+            },
+            "sample_magnus_check": null,
+            "n4_vs_E1_constant": {
+              "max_abs_diff": 0.0041448872067970655,
+              "worst_E_GeV": 0.9,
+              "worst_final_index": 0,
+              "worst_initial_index": 0,
+              "P_approx_at_max": 0.9119800126665615,
+              "P_ref_at_max": 0.9078351254597644,
+              "max_rel_floor_1e-12": 0.6029588928007735,
+              "max_rel_P_ge_1e-3": 0.2591213639222367,
+              "max_rel_P_ge_1e-2": 0.10924453218587313
+            },
+            "n4_vs_E2_profile": {
+              "max_abs_diff": 1.489697254442035e-11,
+              "worst_E_GeV": 0.75,
+              "worst_final_index": 2,
+              "worst_initial_index": 1,
+              "P_approx_at_max": 0.5250587968722978,
+              "P_ref_at_max": 0.5250587968871948,
+              "max_rel_floor_1e-12": 1.2230831748623003e-09,
+              "max_rel_P_ge_1e-3": 2.893134369375247e-10,
+              "max_rel_P_ge_1e-2": 1.5065349484687778e-10
+            },
+            "per_channel_max_abs_vs_E2": {
+              "00": 1.2347345368368678e-11,
+              "01": 9.028444658554236e-12,
+              "02": 4.069695969111109e-12,
+              "10": 6.1535360140752005e-12,
+              "11": 1.0176304243714185e-11,
+              "12": 1.2915224445464446e-11,
+              "20": 6.900979787616279e-12,
+              "21": 1.489697254442035e-11,
+              "22": 1.3562928558030762e-11
+            },
+            "unitarity_metrics": {
+              "unitarity_error": 3.774758283725532e-15,
+              "row_sum_error": 3.6637359812630166e-15,
+              "column_sum_error": 3.6637359812630166e-15,
+              "probability_min": 1.7953356458294633e-05,
+              "probability_max": 0.9978977771151921
+            }
+          },
+          "nubar": {
+            "e1_vs_e2_profile_effect": {
+              "max_abs_diff": 0.002950358924801,
+              "worst_E_GeV": 1.05,
+              "worst_final_index": 0,
+              "worst_initial_index": 0,
+              "P_approx_at_max": 0.9295223744075664,
+              "P_ref_at_max": 0.9265720154827654,
+              "max_rel_floor_1e-12": 0.4748536714515749,
+              "max_rel_P_ge_1e-3": 0.27378557218320315,
+              "max_rel_P_ge_1e-2": 0.08998003317626975
+            },
+            "sample_magnus_check": null,
+            "n4_vs_E1_constant": {
+              "max_abs_diff": 0.002950358920297713,
+              "worst_E_GeV": 1.05,
+              "worst_final_index": 0,
+              "worst_initial_index": 0,
+              "P_approx_at_max": 0.9265720154872686,
+              "P_ref_at_max": 0.9295223744075664,
+              "max_rel_floor_1e-12": 0.9042311557732194,
+              "max_rel_P_ge_1e-3": 0.23795249485960288,
+              "max_rel_P_ge_1e-2": 0.09703151745405478
+            },
+            "n4_vs_E2_profile": {
+              "max_abs_diff": 1.2904455282125582e-11,
+              "worst_E_GeV": 0.75,
+              "worst_final_index": 2,
+              "worst_initial_index": 1,
+              "P_approx_at_max": 0.585852154163386,
+              "P_ref_at_max": 0.5858521541504815,
+              "max_rel_floor_1e-12": 4.962640681739917e-10,
+              "max_rel_P_ge_1e-3": 3.114540573535375e-10,
+              "max_rel_P_ge_1e-2": 1.5042702757165394e-10
+            },
+            "per_channel_max_abs_vs_E2": {
+              "00": 8.056888489704761e-12,
+              "01": 2.318357311681396e-12,
+              "02": 5.425368487799176e-12,
+              "10": 4.012346010995316e-12,
+              "11": 1.2775891455873989e-11,
+              "12": 1.2215672917648135e-11,
+              "20": 3.848386886939892e-12,
+              "21": 1.2904455282125582e-11,
+              "22": 1.2279233185807925e-11
+            },
+            "unitarity_metrics": {
+              "unitarity_error": 3.885780586188048e-15,
+              "row_sum_error": 3.9968028886505635e-15,
+              "column_sum_error": 3.9968028886505635e-15,
+              "probability_min": 0.00010453250683116502,
+              "probability_max": 0.9974598220290958
+            }
+          }
+        },
+        "IO": {
+          "nu": {
+            "e1_vs_e2_profile_effect": {
+              "max_abs_diff": 0.002961605563884251,
+              "worst_E_GeV": 1.05,
+              "worst_final_index": 0,
+              "worst_initial_index": 0,
+              "P_approx_at_max": 0.930810771273054,
+              "P_ref_at_max": 0.9278491657091698,
+              "max_rel_floor_1e-12": 0.19914104515454473,
+              "max_rel_P_ge_1e-3": 0.19914104515454473,
+              "max_rel_P_ge_1e-2": 0.09288286779448114
+            },
+            "sample_magnus_check": null,
+            "n4_vs_E1_constant": {
+              "max_abs_diff": 0.002961605561390357,
+              "worst_E_GeV": 1.05,
+              "worst_final_index": 0,
+              "worst_initial_index": 0,
+              "P_approx_at_max": 0.9278491657116636,
+              "P_ref_at_max": 0.930810771273054,
+              "max_rel_floor_1e-12": 0.16606974300217014,
+              "max_rel_P_ge_1e-3": 0.16606974300217014,
+              "max_rel_P_ge_1e-2": 0.08859680459006242
+            },
+            "n4_vs_E2_profile": {
+              "max_abs_diff": 1.3135770249306233e-11,
+              "worst_E_GeV": 0.75,
+              "worst_final_index": 1,
+              "worst_initial_index": 1,
+              "P_approx_at_max": 0.49048307196545815,
+              "P_ref_at_max": 0.4904830719785939,
+              "max_rel_floor_1e-12": 5.48877170145099e-10,
+              "max_rel_P_ge_1e-3": 2.9420205761998554e-10,
+              "max_rel_P_ge_1e-2": 1.501930513065195e-10
+            },
+            "per_channel_max_abs_vs_E2": {
+              "00": 7.334466367581172e-12,
+              "01": 6.064884705558882e-12,
+              "02": 1.9982626664472036e-12,
+              "10": 2.276102917253553e-12,
+              "11": 1.3135770249306233e-11,
+              "12": 1.1946610367630228e-11,
+              "20": 5.408729020217606e-12,
+              "21": 1.0576539644091554e-11,
+              "22": 1.3016421274159029e-11
+            },
+            "unitarity_metrics": {
+              "unitarity_error": 3.3145549889483728e-15,
+              "row_sum_error": 3.219646771412954e-15,
+              "column_sum_error": 3.219646771412954e-15,
+              "probability_min": 0.0001991230772258736,
+              "probability_max": 0.9946489987831522
+            }
+          },
+          "nubar": {
+            "e1_vs_e2_profile_effect": {
+              "max_abs_diff": 0.004144869647309202,
+              "worst_E_GeV": 0.9,
+              "worst_final_index": 0,
+              "worst_initial_index": 0,
+              "P_approx_at_max": 0.9108712007815006,
+              "P_ref_at_max": 0.9150160704288098,
+              "max_rel_floor_1e-12": 0.21614271872343518,
+              "max_rel_P_ge_1e-3": 0.21614271872343518,
+              "max_rel_P_ge_1e-2": 0.1081079299932397
+            },
+            "sample_magnus_check": null,
+            "n4_vs_E1_constant": {
+              "max_abs_diff": 0.004144869642363047,
+              "worst_E_GeV": 0.9,
+              "worst_final_index": 0,
+              "worst_initial_index": 0,
+              "P_approx_at_max": 0.9150160704238637,
+              "P_ref_at_max": 0.9108712007815006,
+              "max_rel_floor_1e-12": 0.17772808691307862,
+              "max_rel_P_ge_1e-3": 0.17772808691307862,
+              "max_rel_P_ge_1e-2": 0.10778169081633107
+            },
+            "n4_vs_E2_profile": {
+              "max_abs_diff": 1.4228895839352163e-11,
+              "worst_E_GeV": 0.75,
+              "worst_final_index": 1,
+              "worst_initial_index": 2,
+              "P_approx_at_max": 0.42280570750968144,
+              "P_ref_at_max": 0.42280570752391033,
+              "max_rel_floor_1e-12": 6.490794685837028e-10,
+              "max_rel_P_ge_1e-3": 4.867682356324193e-10,
+              "max_rel_P_ge_1e-2": 1.8321276087903532e-10
+            },
+            "per_channel_max_abs_vs_E2": {
+              "00": 1.0786482818048171e-11,
+              "01": 4.614808535308157e-12,
+              "02": 8.591558020576429e-12,
+              "10": 1.0592915433704775e-11,
+              "11": 1.065669774646949e-11,
+              "12": 1.4228895839352163e-11,
+              "20": 2.2777005975749276e-12,
+              "21": 1.0361933533431511e-11,
+              "22": 1.0060619004548244e-11
+            },
+            "unitarity_metrics": {
+              "unitarity_error": 4.884981308350689e-15,
+              "row_sum_error": 4.884981308350689e-15,
+              "column_sum_error": 4.884981308350689e-15,
+              "probability_min": 0.000708699115746087,
+              "probability_max": 0.9912556469040309
+            }
+          }
+        }
+      },
+      "layer_convergence_single_point_NO_nu_E1GeV": 1.5225149363473633e-08
+    }
+  },
+  "limits": {
+    "deltaA_zero_n4_vs_E1_max_abs": 2.220446049250313e-15,
+    "A_zero_n4_vs_E1_max_abs": 4.440892098500626e-16,
+    "alpha_zero_n4_vs_E1_max_abs": 0.003177571123686551,
+    "alpha_zero_n4_vs_E2_max_abs": 7.283451619599646e-12,
+    "s13_zero_n4_vs_E1_max_abs": 5.083529687144317e-05,
+    "s13_zero_n4_vs_E2_max_abs": 1.7240653349404056e-12,
+    "s13_zero_P_mue_max": 0.0063277372543774375,
+    "L_tiny_1e-6_max_abs_from_identity": 3.290627492713583e-09,
+    "anti_unitarity_error": 3.612476740122282e-12,
+    "anti_probability_row_sum_error": 9.623413177450857e-13,
+    "anti_probability_col_sum_error": 9.577894033441225e-13
+  },
+  "scaling": {
+    "energies_GeV": [
+      0.5,
+      0.75,
+      1.0,
+      1.25,
+      1.5,
+      1.75,
+      2.0,
+      2.25,
+      2.5,
+      2.75,
+      3.0,
+      3.25,
+      3.5,
+      3.75,
+      4.0,
+      4.25,
+      4.5,
+      4.75,
+      5.0
+    ],
+    "rows": [
+      {
+        "lambda": 0.05,
+        "order_n": 1,
+        "max_abs_diff_vs_E2_scaled": 1.20854701468609e-07
+      },
+      {
+        "lambda": 0.05,
+        "order_n": 2,
+        "max_abs_diff_vs_E2_scaled": 3.257860647920552e-11
+      },
+      {
+        "lambda": 0.05,
+        "order_n": 3,
+        "max_abs_diff_vs_E2_scaled": 4.516609308780062e-12
+      },
+      {
+        "lambda": 0.05,
+        "order_n": 4,
+        "max_abs_diff_vs_E2_scaled": 4.518385665619462e-12
+      },
+      {
+        "lambda": 0.1,
+        "order_n": 1,
+        "max_abs_diff_vs_E2_scaled": 4.831071873656612e-07
+      },
+      {
+        "lambda": 0.1,
+        "order_n": 2,
+        "max_abs_diff_vs_E2_scaled": 2.705229373844986e-10
+      },
+      {
+        "lambda": 0.1,
+        "order_n": 3,
+        "max_abs_diff_vs_E2_scaled": 3.0240254744740014e-12
+      },
+      {
+        "lambda": 0.1,
+        "order_n": 4,
+        "max_abs_diff_vs_E2_scaled": 3.063105324940807e-12
+      },
+      {
+        "lambda": 0.2,
+        "order_n": 1,
+        "max_abs_diff_vs_E2_scaled": 1.9299130102901074e-06
+      },
+      {
+        "lambda": 0.2,
+        "order_n": 2,
+        "max_abs_diff_vs_E2_scaled": 2.1510534464752595e-09
+      },
+      {
+        "lambda": 0.2,
+        "order_n": 3,
+        "max_abs_diff_vs_E2_scaled": 4.447997525858227e-12
+      },
+      {
+        "lambda": 0.2,
+        "order_n": 4,
+        "max_abs_diff_vs_E2_scaled": 3.888334099144686e-12
+      },
+      {
+        "lambda": 0.4,
+        "order_n": 1,
+        "max_abs_diff_vs_E2_scaled": 7.699479779854634e-06
+      },
+      {
+        "lambda": 0.4,
+        "order_n": 2,
+        "max_abs_diff_vs_E2_scaled": 1.718431130726117e-08
+      },
+      {
+        "lambda": 0.4,
+        "order_n": 3,
+        "max_abs_diff_vs_E2_scaled": 5.180905704449401e-11
+      },
+      {
+        "lambda": 0.4,
+        "order_n": 4,
+        "max_abs_diff_vs_E2_scaled": 2.5373037004783328e-12
+      },
+      {
+        "lambda": 0.8,
+        "order_n": 1,
+        "max_abs_diff_vs_E2_scaled": 3.063542340153713e-05
+      },
+      {
+        "lambda": 0.8,
+        "order_n": 2,
+        "max_abs_diff_vs_E2_scaled": 1.3662171882700136e-07
+      },
+      {
+        "lambda": 0.8,
+        "order_n": 3,
+        "max_abs_diff_vs_E2_scaled": 8.287682207175351e-10
+      },
+      {
+        "lambda": 0.8,
+        "order_n": 4,
+        "max_abs_diff_vs_E2_scaled": 4.7866155483689e-12
+      },
+      {
+        "lambda": 1.0,
+        "order_n": 1,
+        "max_abs_diff_vs_E2_scaled": 4.774004765273343e-05
+      },
+      {
+        "lambda": 1.0,
+        "order_n": 2,
+        "max_abs_diff_vs_E2_scaled": 2.660210858262957e-07
+      },
+      {
+        "lambda": 1.0,
+        "order_n": 3,
+        "max_abs_diff_vs_E2_scaled": 2.0245563558951574e-09
+      },
+      {
+        "lambda": 1.0,
+        "order_n": 4,
+        "max_abs_diff_vs_E2_scaled": 1.489697254442035e-11
+      }
+    ],
+    "slopes": {
+      "1": {
+        "slope": 1.9880191452724367,
+        "n_points": 2,
+        "lambda_fit_min": 0.8
+      },
+      "2": {
+        "slope": 2.986237520356937,
+        "n_points": 2,
+        "lambda_fit_min": 0.8
+      },
+      "3": {
+        "slope": 4.002649145486027,
+        "n_points": 2,
+        "lambda_fit_min": 0.8
+      },
+      "4": {
+        "slope": 5.08791047331153,
+        "n_points": 2,
+        "lambda_fit_min": 0.8
+      }
+    }
+  },
+  "layer_convergence": {
+    "experiment": "DUNE",
+    "ordering": "NO",
+    "mode": "nu",
+    "energies_GeV": [
+      0.5,
+      0.55,
+      0.6,
+      0.65,
+      0.7,
+      0.75,
+      0.8,
+      0.8500000000000001,
+      0.9,
+      0.95,
+      1.0,
+      1.05,
+      1.1,
+      1.15,
+      1.2000000000000002,
+      1.25,
+      1.3,
+      1.35,
+      1.4,
+      1.4500000000000002,
+      1.5,
+      1.55,
+      1.6,
+      1.6500000000000001,
+      1.7000000000000002,
+      1.75,
+      1.8,
+      1.85,
+      1.9000000000000001,
+      1.9500000000000002,
+      2.0,
+      2.05,
+      2.1,
+      2.1500000000000004,
+      2.2,
+      2.25,
+      2.3,
+      2.35,
+      2.4000000000000004,
+      2.45,
+      2.5,
+      2.5500000000000003,
+      2.6,
+      2.65,
+      2.7,
+      2.75,
+      2.8000000000000003,
+      2.85,
+      2.9000000000000004,
+      2.95,
+      3.0,
+      3.0500000000000003,
+      3.1,
+      3.1500000000000004,
+      3.2,
+      3.25,
+      3.3000000000000003,
+      3.35,
+      3.4000000000000004,
+      3.45,
+      3.5,
+      3.5500000000000003,
+      3.6,
+      3.6500000000000004,
+      3.7,
+      3.75,
+      3.8000000000000003,
+      3.85,
+      3.9000000000000004,
+      3.95,
+      4.0,
+      4.050000000000001,
+      4.1,
+      4.15,
+      4.2,
+      4.25,
+      4.300000000000001,
+      4.35,
+      4.4,
+      4.45,
+      4.5,
+      4.55,
+      4.6000000000000005,
+      4.65,
+      4.7,
+      4.75,
+      4.8,
+      4.8500000000000005,
+      4.9,
+      4.95,
+      5.0
+    ],
+    "rows": [
+      {
+        "n_layers": 800,
+        "eta_bar": 1.5347999073973568,
+        "max_abs_vs_previous": null
+      },
+      {
+        "n_layers": 1600,
+        "eta_bar": 1.5347150351816852,
+        "max_abs_vs_previous": 4.3512103500287225e-06
+      },
+      {
+        "n_layers": 3200,
+        "eta_bar": 1.5347521566954676,
+        "max_abs_vs_previous": 1.901449475871786e-06
+      },
+      {
+        "n_layers": 6400,
+        "eta_bar": 1.5347603095472826,
+        "max_abs_vs_previous": 4.0812945323320804e-07
+      }
+    ]
+  },
+  "summary": {
+    "T2HK": {
+      "n4_vs_E2": 1.1535550292762764e-11,
+      "profile_E1_vs_E2": 1.1535550292762764e-11,
+      "unitarity": 2.220446049250313e-15
+    },
+    "JUNO": {
+      "n4_vs_E2": 9.422795876901091e-12,
+      "profile_E1_vs_E2": 9.422795876901091e-12,
+      "unitarity": 2.220446049250313e-15
+    },
+    "DUNE": {
+      "n4_vs_E2": 1.489697254442035e-11,
+      "profile_E1_vs_E2": 0.004144887213177406,
+      "unitarity": 4.884981308350689e-15
+    }
+  },
+  "all_pass": true
+}

@@ -1,0 +1,989 @@
+{
+  "scope": "Constructed historical-model eight-solution benchmark B; not a published figure fit or experimental likelihood analysis.",
+  "inputs": {
+    "L_km": 300.0,
+    "E_GeV": 1.0,
+    "eta": 1.2844,
+    "dm21_eV2": 5e-05,
+    "abs_dm31_eV2": 0.003,
+    "sin2_2theta12": 0.8,
+    "sin2_2theta23": 0.9,
+    "theta23_lower_radians": 0.6245228861991272,
+    "theta23_upper_radians": 0.9462734405957693,
+    "q_truth": 0.01,
+    "delta_truth_radians": 0.0,
+    "truth_ordering": "NO",
+    "truth_octant": "lower",
+    "phase_constant": 1.27,
+    "matter_constant": 0.000152,
+    "q_domain": "0 < q < 0.1 (historical small-angle regime)"
+  },
+  "target_probabilities_analytic": [
+    0.0038240295019183867,
+    0.003433709493066954
+  ],
+  "target_probabilities_exact": [
+    0.0038229890973229402,
+    0.0034375036327888115
+  ],
+  "truth_analytic_minus_exact": [
+    1.0404045954464508e-06,
+    -3.794139721857454e-06
+  ],
+  "truth_analytic_exact_max_abs_difference": 3.794139721857454e-06,
+  "deduplication_rule": "在每一离散分支内，当 |Δq| ≤ 1e-6 且圆周角距 |Δδ| ≤ 1e-6 时合并；NO/IO 排序与低/高八分圆分支彼此不同，除非 sin²2θ23 = 1（此时构造分支时合并上下八分圆）。",
+  "approximate_model": {
+    "total_distinct_solutions": 8,
+    "max_analytic_residual": 2.6020852139652106e-18,
+    "branches": {
+      "NO_lower": {
+        "branch_key": "NO_lower",
+        "status": "discrete",
+        "matrix_rank": 2,
+        "raw_algebraic_root_count": 2,
+        "count": 2,
+        "solutions": [
+          {
+            "q": 0.009999999999999998,
+            "delta_radians": 0.0,
+            "delta_over_pi": 0.0,
+            "theta13_radians": 0.05008371058077989,
+            "residual": 1.3010426069826053e-18,
+            "root_kind": "real_pair"
+          },
+          {
+            "q": 0.014774356987689282,
+            "delta_radians": 3.115692009543616,
+            "delta_over_pi": 0.9917555689415745,
+            "theta13_radians": 0.06092556187776269,
+            "residual": 8.673617379884035e-19,
+            "root_kind": "real_pair"
+          }
+        ],
+        "rejected": []
+      },
+      "NO_upper": {
+        "branch_key": "NO_upper",
+        "status": "discrete",
+        "matrix_rank": 2,
+        "raw_algebraic_root_count": 2,
+        "count": 2,
+        "solutions": [
+          {
+            "q": 0.0056422304945090585,
+            "delta_radians": 0.01040666707200302,
+            "delta_over_pi": 0.0033125450112418834,
+            "theta13_radians": 0.037592798949392485,
+            "residual": 8.673617379884035e-19,
+            "root_kind": "real_pair"
+          },
+          {
+            "q": 0.007449028610670647,
+            "delta_radians": 3.1059588739446884,
+            "delta_over_pi": 0.9886574156568685,
+            "theta13_radians": 0.04320763374315303,
+            "residual": 1.3010426069826053e-18,
+            "root_kind": "real_pair"
+          }
+        ],
+        "rejected": []
+      },
+      "IO_lower": {
+        "branch_key": "IO_lower",
+        "status": "discrete",
+        "matrix_rank": 2,
+        "raw_algebraic_root_count": 2,
+        "count": 2,
+        "solutions": [
+          {
+            "q": 0.010123925636826908,
+            "delta_radians": 3.4373390568315956,
+            "delta_over_pi": 1.0941390039551635,
+            "theta13_radians": 0.05039413641221408,
+            "residual": 2.168404344971009e-18,
+            "root_kind": "real_pair"
+          },
+          {
+            "q": 0.01471867438577691,
+            "delta_radians": 6.01322915812351,
+            "delta_over_pi": 1.914070288919346,
+            "theta13_radians": 0.06081007277093145,
+            "residual": 2.6020852139652106e-18,
+            "root_kind": "real_pair"
+          }
+        ],
+        "rejected": []
+      },
+      "IO_upper": {
+        "branch_key": "IO_upper",
+        "status": "discrete",
+        "matrix_rank": 2,
+        "raw_algebraic_root_count": 2,
+        "count": 2,
+        "solutions": [
+          {
+            "q": 0.00572825020201825,
+            "delta_radians": 3.5510992520523113,
+            "delta_over_pi": 1.1303499987481154,
+            "theta13_radians": 0.03787882441916965,
+            "residual": 2.6020852139652106e-18,
+            "root_kind": "real_pair"
+          },
+          {
+            "q": 0.007398460740329808,
+            "delta_radians": 5.898801085233699,
+            "delta_over_pi": 1.8776467020615597,
+            "theta13_radians": 0.04306036118020608,
+            "residual": 2.168404344971009e-18,
+            "root_kind": "real_pair"
+          }
+        ],
+        "rejected": []
+      }
+    }
+  },
+  "exact_model": {
+    "total_distinct_solutions": 8,
+    "max_exact_residual": 1.214306433183765e-17,
+    "per_branch_counts": {
+      "NO_lower": 2,
+      "NO_upper": 2,
+      "IO_lower": 2,
+      "IO_upper": 2
+    },
+    "branches": {
+      "NO_lower": {
+        "branch_key": "NO_lower",
+        "ordering": 1,
+        "ordering_label": "NO",
+        "octant": "lower",
+        "theta23_radians": 0.6245228861991272,
+        "sin_theta23": 0.584710284663765,
+        "status": "discrete",
+        "count": 2,
+        "solutions": [
+          {
+            "index_in_branch": 0,
+            "branch_key": "NO_lower",
+            "ordering": 1,
+            "ordering_label": "NO",
+            "octant": "lower",
+            "theta23_radians": 0.6245228861991272,
+            "sin_theta23": 0.584710284663765,
+            "q": 0.01000000000000009,
+            "delta_radians": 0.0,
+            "delta_over_pi": 0.0,
+            "theta13_radians": 0.05008371058078012,
+            "theta13_degrees": 2.869585238633406,
+            "residual": 1.214306433183765e-17,
+            "residual_nu": 1.214306433183765e-17,
+            "residual_anti": 1.214306433183765e-17,
+            "method": "trf_bounded",
+            "seed_source": "grid_local_minimum",
+            "nfev": 5,
+            "second_energy_GeV": 0.7,
+            "second_energy_probabilities_exact": [
+              0.0040360119799747116,
+              0.003370849231465602
+            ],
+            "second_energy_max_abs_residual": 7.41594285980085e-17
+          },
+          {
+            "index_in_branch": 1,
+            "branch_key": "NO_lower",
+            "ordering": 1,
+            "ordering_label": "NO",
+            "octant": "lower",
+            "theta23_radians": 0.6245228861991272,
+            "sin_theta23": 0.584710284663765,
+            "q": 0.014938519496005014,
+            "delta_radians": 3.1153510519542325,
+            "delta_over_pi": 0.9916470387701043,
+            "theta13_radians": 0.06126480301944462,
+            "theta13_degrees": 3.510214645714519,
+            "residual": 5.204170427930421e-18,
+            "residual_nu": 5.204170427930421e-18,
+            "residual_anti": 1.3010426069826053e-18,
+            "method": "trf_bounded",
+            "seed_source": "analytic_branch_inversion",
+            "nfev": 4,
+            "second_energy_GeV": 0.7,
+            "second_energy_probabilities_exact": [
+              0.006036788272621612,
+              0.005165080033125221
+            ],
+            "second_energy_max_abs_residual": 0.0020007762926469433
+          }
+        ],
+        "min_pairwise_separation": {
+          "min_q_difference": 0.0049385194960049235,
+          "min_angular_delta_difference": 3.1153510519542325,
+          "min_combined_distance": 3.1202895714502374,
+          "pair": [
+            0,
+            1
+          ]
+        },
+        "analytic_seed_count": 2,
+        "analytic_seed_solutions": [
+          {
+            "q": 0.010004646390025256,
+            "delta_radians": 0.0018734316275347033,
+            "residual_analytic": 8.673617379884035e-19
+          },
+          {
+            "q": 0.014779882196635208,
+            "delta_radians": 3.114150179985106,
+            "residual_analytic": 0.0
+          }
+        ],
+        "analytic_only_refined_solutions": [
+          {
+            "q": 0.009999999999998663,
+            "delta_radians": 0.0,
+            "residual": 4.796510411075872e-16
+          },
+          {
+            "q": 0.014938519496005014,
+            "delta_radians": 3.1153510519542325,
+            "residual": 5.204170427930421e-18
+          }
+        ],
+        "multistart_used": true,
+        "multistart_grid_summary": {
+          "n_q": 32,
+          "n_delta": 48,
+          "seed_count": 16
+        },
+        "seed_counts": {
+          "analytic": 2,
+          "grid": 16
+        },
+        "failed_seed_count": 0,
+        "failed_seeds": [],
+        "merged_duplicate_count": 16,
+        "analytic_info_rejected": [],
+        "analytic_info_matrix_rank": 2
+      },
+      "NO_upper": {
+        "branch_key": "NO_upper",
+        "ordering": 1,
+        "ordering_label": "NO",
+        "octant": "upper",
+        "theta23_radians": 0.9462734405957693,
+        "sin_theta23": 0.8112421851755608,
+        "status": "discrete",
+        "count": 2,
+        "solutions": [
+          {
+            "index_in_branch": 0,
+            "branch_key": "NO_upper",
+            "ordering": 1,
+            "ordering_label": "NO",
+            "octant": "upper",
+            "theta23_radians": 0.9462734405957693,
+            "sin_theta23": 0.8112421851755608,
+            "q": 0.005650098633511029,
+            "delta_radians": 0.010971298768011728,
+            "delta_over_pi": 0.003492272862134176,
+            "theta13_radians": 0.03761905109570397,
+            "theta13_degrees": 2.1554128570708326,
+            "residual": 7.806255641895632e-18,
+            "residual_nu": 7.806255641895632e-18,
+            "residual_anti": 3.903127820947816e-18,
+            "method": "trf_bounded",
+            "seed_source": "grid_low_residual",
+            "nfev": 5,
+            "second_energy_GeV": 0.7,
+            "second_energy_probabilities_exact": [
+              0.004184737354597849,
+              0.0034941240882741327
+            ],
+            "second_energy_max_abs_residual": 0.0001487253746231803
+          },
+          {
+            "index_in_branch": 1,
+            "branch_key": "NO_upper",
+            "ordering": 1,
+            "ordering_label": "NO",
+            "octant": "upper",
+            "theta23_radians": 0.9462734405957693,
+            "sin_theta23": 0.8112421851755608,
+            "q": 0.007519849955461668,
+            "delta_radians": 3.1050333216854766,
+            "delta_over_pi": 0.9883628032225816,
+            "theta13_radians": 0.043413060537905404,
+            "theta13_degrees": 2.487385144567923,
+            "residual": 9.107298248878237e-18,
+            "residual_nu": 5.204170427930421e-18,
+            "residual_anti": 9.107298248878237e-18,
+            "method": "trf_bounded",
+            "seed_source": "grid_local_minimum",
+            "nfev": 4,
+            "second_energy_GeV": 0.7,
+            "second_energy_probabilities_exact": [
+              0.005643489986217451,
+              0.004801745569159538
+            ],
+            "second_energy_max_abs_residual": 0.0016074780062427822
+          }
+        ],
+        "min_pairwise_separation": {
+          "min_q_difference": 0.0018697513219506382,
+          "min_angular_delta_difference": 3.094062022917465,
+          "min_combined_distance": 3.0959317742394155,
+          "pair": [
+            0,
+            1
+          ]
+        },
+        "analytic_seed_count": 2,
+        "analytic_seed_solutions": [
+          {
+            "q": 0.005644739846172303,
+            "delta_radians": 0.012900253454498987,
+            "residual_analytic": 4.336808689942018e-19
+          },
+          {
+            "q": 0.007451803342151121,
+            "delta_radians": 3.103787996814392,
+            "residual_analytic": 1.734723475976807e-18
+          }
+        ],
+        "analytic_only_refined_solutions": [
+          {
+            "q": 0.005650098633510294,
+            "delta_radians": 0.010971298770880399,
+            "residual": 3.404828502473478e-15
+          },
+          {
+            "q": 0.007519849955483052,
+            "delta_radians": 3.1050333216692336,
+            "residual": 2.8559619946744164e-14
+          }
+        ],
+        "multistart_used": true,
+        "multistart_grid_summary": {
+          "n_q": 32,
+          "n_delta": 48,
+          "seed_count": 16
+        },
+        "seed_counts": {
+          "analytic": 2,
+          "grid": 16
+        },
+        "failed_seed_count": 0,
+        "failed_seeds": [],
+        "merged_duplicate_count": 16,
+        "analytic_info_rejected": [],
+        "analytic_info_matrix_rank": 2
+      },
+      "IO_lower": {
+        "branch_key": "IO_lower",
+        "ordering": -1,
+        "ordering_label": "IO",
+        "octant": "lower",
+        "theta23_radians": 0.6245228861991272,
+        "sin_theta23": 0.584710284663765,
+        "status": "discrete",
+        "count": 2,
+        "solutions": [
+          {
+            "index_in_branch": 0,
+            "branch_key": "IO_lower",
+            "ordering": -1,
+            "ordering_label": "IO",
+            "octant": "lower",
+            "theta23_radians": 0.6245228861991272,
+            "sin_theta23": 0.584710284663765,
+            "q": 0.010139750657078554,
+            "delta_radians": 3.4333074716081975,
+            "delta_over_pi": 1.0928557105215635,
+            "theta13_radians": 0.05043364136220764,
+            "theta13_degrees": 2.8896347955309176,
+            "residual": 7.806255641895632e-18,
+            "residual_nu": 7.806255641895632e-18,
+            "residual_anti": 3.0357660829594124e-18,
+            "method": "trf_bounded",
+            "seed_source": "grid_low_residual",
+            "nfev": 6,
+            "second_energy_GeV": 0.7,
+            "second_energy_probabilities_exact": [
+              0.003954495723137414,
+              0.0033023001259536435
+            ],
+            "second_energy_max_abs_residual": 8.151625683725482e-05
+          },
+          {
+            "index_in_branch": 1,
+            "branch_key": "IO_lower",
+            "ordering": -1,
+            "ordering_label": "IO",
+            "octant": "lower",
+            "theta23_radians": 0.6245228861991272,
+            "sin_theta23": 0.584710284663765,
+            "q": 0.014572001314758151,
+            "delta_radians": 6.015706021315858,
+            "delta_over_pi": 1.914858698960195,
+            "theta13_radians": 0.06050482974036689,
+            "theta13_degrees": 3.466671384280647,
+            "residual": 5.204170427930421e-18,
+            "residual_nu": 5.204170427930421e-18,
+            "residual_anti": 8.673617379884035e-19,
+            "method": "trf_bounded",
+            "seed_source": "grid_low_residual",
+            "nfev": 5,
+            "second_energy_GeV": 0.7,
+            "second_energy_probabilities_exact": [
+              0.005756039458667457,
+              0.005311559615762624
+            ],
+            "second_energy_max_abs_residual": 0.0019407103842970959
+          }
+        ],
+        "min_pairwise_separation": {
+          "min_q_difference": 0.004432250657679597,
+          "min_angular_delta_difference": 2.5823985497076607,
+          "min_combined_distance": 2.58683080036534,
+          "pair": [
+            0,
+            1
+          ]
+        },
+        "analytic_seed_count": 2,
+        "analytic_seed_solutions": [
+          {
+            "q": 0.010127036213359409,
+            "delta_radians": 3.4354661351007203,
+            "residual_analytic": 3.0357660829594124e-18
+          },
+          {
+            "q": 0.014724890142871363,
+            "delta_radians": 6.014773279824436,
+            "residual_analytic": 2.168404344971009e-18
+          }
+        ],
+        "analytic_only_refined_solutions": [
+          {
+            "q": 0.010139750657072946,
+            "delta_radians": 3.4333074716079546,
+            "residual": 1.9658753791507166e-15
+          },
+          {
+            "q": 0.01457200131475807,
+            "delta_radians": 6.015706021315858,
+            "residual": 5.074066167232161e-17
+          }
+        ],
+        "multistart_used": true,
+        "multistart_grid_summary": {
+          "n_q": 32,
+          "n_delta": 48,
+          "seed_count": 16
+        },
+        "seed_counts": {
+          "analytic": 2,
+          "grid": 16
+        },
+        "failed_seed_count": 0,
+        "failed_seeds": [],
+        "merged_duplicate_count": 16,
+        "analytic_info_rejected": [],
+        "analytic_info_matrix_rank": 2
+      },
+      "IO_upper": {
+        "branch_key": "IO_upper",
+        "ordering": -1,
+        "ordering_label": "IO",
+        "octant": "upper",
+        "theta23_radians": 0.9462734405957693,
+        "sin_theta23": 0.8112421851755608,
+        "status": "discrete",
+        "count": 2,
+        "solutions": [
+          {
+            "index_in_branch": 0,
+            "branch_key": "IO_upper",
+            "ordering": -1,
+            "ordering_label": "IO",
+            "octant": "upper",
+            "theta23_radians": 0.9462734405957693,
+            "sin_theta23": 0.8112421851755608,
+            "q": 0.005725225105019825,
+            "delta_radians": 3.546161476004487,
+            "delta_over_pi": 1.1287782558163315,
+            "theta13_radians": 0.037868801994684835,
+            "theta13_degrees": 2.1697225295120344,
+            "residual": 6.938893903907228e-18,
+            "residual_nu": 6.938893903907228e-18,
+            "residual_anti": 3.469446951953614e-18,
+            "method": "trf_bounded",
+            "seed_source": "grid_low_residual",
+            "nfev": 5,
+            "second_energy_GeV": 0.7,
+            "second_energy_probabilities_exact": [
+              0.004103192516490611,
+              0.003480048216039964
+            ],
+            "second_energy_max_abs_residual": 0.00010919898457443632
+          },
+          {
+            "index_in_branch": 1,
+            "branch_key": "IO_upper",
+            "ordering": -1,
+            "ordering_label": "IO",
+            "octant": "upper",
+            "theta23_radians": 0.9462734405957693,
+            "sin_theta23": 0.8112421851755608,
+            "q": 0.007338889713842927,
+            "delta_radians": 5.902272875216901,
+            "delta_over_pi": 1.8787518071359666,
+            "theta13_radians": 0.04288622569550621,
+            "theta13_degrees": 2.4571997315980094,
+            "residual": 7.806255641895632e-18,
+            "residual_nu": 7.806255641895632e-18,
+            "residual_anti": 7.806255641895632e-18,
+            "method": "trf_bounded",
+            "seed_source": "grid_low_residual",
+            "nfev": 5,
+            "second_energy_GeV": 0.7,
+            "second_energy_probabilities_exact": [
+              0.005365698578086061,
+              0.004888698879787497
+            ],
+            "second_energy_max_abs_residual": 0.001517849648321969
+          }
+        ],
+        "min_pairwise_separation": {
+          "min_q_difference": 0.001613664608823102,
+          "min_angular_delta_difference": 2.3561113992124136,
+          "min_combined_distance": 2.3577250638212366,
+          "pair": [
+            0,
+            1
+          ]
+        },
+        "analytic_seed_count": 2,
+        "analytic_seed_solutions": [
+          {
+            "q": 0.005729677145908594,
+            "delta_radians": 3.5485107672315537,
+            "residual_analytic": 2.168404344971009e-18
+          },
+          {
+            "q": 0.007401878769432452,
+            "delta_radians": 5.901069517297809,
+            "residual_analytic": 2.168404344971009e-18
+          }
+        ],
+        "analytic_only_refined_solutions": [
+          {
+            "q": 0.005725225105019854,
+            "delta_radians": 3.5461614760045004,
+            "residual": 4.119968255444917e-17
+          },
+          {
+            "q": 0.007338889713842872,
+            "delta_radians": 5.902272875216898,
+            "residual": 1.3877787807814457e-17
+          }
+        ],
+        "multistart_used": true,
+        "multistart_grid_summary": {
+          "n_q": 32,
+          "n_delta": 48,
+          "seed_count": 16
+        },
+        "seed_counts": {
+          "analytic": 2,
+          "grid": 16
+        },
+        "failed_seed_count": 0,
+        "failed_seeds": [],
+        "merged_duplicate_count": 16,
+        "analytic_info_rejected": [],
+        "analytic_info_matrix_rank": 2
+      }
+    },
+    "multistart_config": {
+      "n_q": 32,
+      "n_delta": 48,
+      "top_k": 16,
+      "dedup_tol_q": 1e-06,
+      "dedup_tol_delta": 1e-06
+    },
+    "global_min_within_branch_separation": {
+      "distance": 2.3577250638212366,
+      "indices": [
+        6,
+        7
+      ],
+      "scope": "same_branch"
+    }
+  },
+  "solutions": [
+    {
+      "index_in_branch": 0,
+      "branch_key": "NO_lower",
+      "ordering": 1,
+      "ordering_label": "NO",
+      "octant": "lower",
+      "theta23_radians": 0.6245228861991272,
+      "sin_theta23": 0.584710284663765,
+      "q": 0.01000000000000009,
+      "delta_radians": 0.0,
+      "delta_over_pi": 0.0,
+      "theta13_radians": 0.05008371058078012,
+      "theta13_degrees": 2.869585238633406,
+      "residual": 1.214306433183765e-17,
+      "residual_nu": 1.214306433183765e-17,
+      "residual_anti": 1.214306433183765e-17,
+      "method": "trf_bounded",
+      "seed_source": "grid_local_minimum",
+      "nfev": 5,
+      "second_energy_GeV": 0.7,
+      "second_energy_probabilities_exact": [
+        0.0040360119799747116,
+        0.003370849231465602
+      ],
+      "second_energy_max_abs_residual": 7.41594285980085e-17
+    },
+    {
+      "index_in_branch": 1,
+      "branch_key": "NO_lower",
+      "ordering": 1,
+      "ordering_label": "NO",
+      "octant": "lower",
+      "theta23_radians": 0.6245228861991272,
+      "sin_theta23": 0.584710284663765,
+      "q": 0.014938519496005014,
+      "delta_radians": 3.1153510519542325,
+      "delta_over_pi": 0.9916470387701043,
+      "theta13_radians": 0.06126480301944462,
+      "theta13_degrees": 3.510214645714519,
+      "residual": 5.204170427930421e-18,
+      "residual_nu": 5.204170427930421e-18,
+      "residual_anti": 1.3010426069826053e-18,
+      "method": "trf_bounded",
+      "seed_source": "analytic_branch_inversion",
+      "nfev": 4,
+      "second_energy_GeV": 0.7,
+      "second_energy_probabilities_exact": [
+        0.006036788272621612,
+        0.005165080033125221
+      ],
+      "second_energy_max_abs_residual": 0.0020007762926469433
+    },
+    {
+      "index_in_branch": 0,
+      "branch_key": "NO_upper",
+      "ordering": 1,
+      "ordering_label": "NO",
+      "octant": "upper",
+      "theta23_radians": 0.9462734405957693,
+      "sin_theta23": 0.8112421851755608,
+      "q": 0.005650098633511029,
+      "delta_radians": 0.010971298768011728,
+      "delta_over_pi": 0.003492272862134176,
+      "theta13_radians": 0.03761905109570397,
+      "theta13_degrees": 2.1554128570708326,
+      "residual": 7.806255641895632e-18,
+      "residual_nu": 7.806255641895632e-18,
+      "residual_anti": 3.903127820947816e-18,
+      "method": "trf_bounded",
+      "seed_source": "grid_low_residual",
+      "nfev": 5,
+      "second_energy_GeV": 0.7,
+      "second_energy_probabilities_exact": [
+        0.004184737354597849,
+        0.0034941240882741327
+      ],
+      "second_energy_max_abs_residual": 0.0001487253746231803
+    },
+    {
+      "index_in_branch": 1,
+      "branch_key": "NO_upper",
+      "ordering": 1,
+      "ordering_label": "NO",
+      "octant": "upper",
+      "theta23_radians": 0.9462734405957693,
+      "sin_theta23": 0.8112421851755608,
+      "q": 0.007519849955461668,
+      "delta_radians": 3.1050333216854766,
+      "delta_over_pi": 0.9883628032225816,
+      "theta13_radians": 0.043413060537905404,
+      "theta13_degrees": 2.487385144567923,
+      "residual": 9.107298248878237e-18,
+      "residual_nu": 5.204170427930421e-18,
+      "residual_anti": 9.107298248878237e-18,
+      "method": "trf_bounded",
+      "seed_source": "grid_local_minimum",
+      "nfev": 4,
+      "second_energy_GeV": 0.7,
+      "second_energy_probabilities_exact": [
+        0.005643489986217451,
+        0.004801745569159538
+      ],
+      "second_energy_max_abs_residual": 0.0016074780062427822
+    },
+    {
+      "index_in_branch": 0,
+      "branch_key": "IO_lower",
+      "ordering": -1,
+      "ordering_label": "IO",
+      "octant": "lower",
+      "theta23_radians": 0.6245228861991272,
+      "sin_theta23": 0.584710284663765,
+      "q": 0.010139750657078554,
+      "delta_radians": 3.4333074716081975,
+      "delta_over_pi": 1.0928557105215635,
+      "theta13_radians": 0.05043364136220764,
+      "theta13_degrees": 2.8896347955309176,
+      "residual": 7.806255641895632e-18,
+      "residual_nu": 7.806255641895632e-18,
+      "residual_anti": 3.0357660829594124e-18,
+      "method": "trf_bounded",
+      "seed_source": "grid_low_residual",
+      "nfev": 6,
+      "second_energy_GeV": 0.7,
+      "second_energy_probabilities_exact": [
+        0.003954495723137414,
+        0.0033023001259536435
+      ],
+      "second_energy_max_abs_residual": 8.151625683725482e-05
+    },
+    {
+      "index_in_branch": 1,
+      "branch_key": "IO_lower",
+      "ordering": -1,
+      "ordering_label": "IO",
+      "octant": "lower",
+      "theta23_radians": 0.6245228861991272,
+      "sin_theta23": 0.584710284663765,
+      "q": 0.014572001314758151,
+      "delta_radians": 6.015706021315858,
+      "delta_over_pi": 1.914858698960195,
+      "theta13_radians": 0.06050482974036689,
+      "theta13_degrees": 3.466671384280647,
+      "residual": 5.204170427930421e-18,
+      "residual_nu": 5.204170427930421e-18,
+      "residual_anti": 8.673617379884035e-19,
+      "method": "trf_bounded",
+      "seed_source": "grid_low_residual",
+      "nfev": 5,
+      "second_energy_GeV": 0.7,
+      "second_energy_probabilities_exact": [
+        0.005756039458667457,
+        0.005311559615762624
+      ],
+      "second_energy_max_abs_residual": 0.0019407103842970959
+    },
+    {
+      "index_in_branch": 0,
+      "branch_key": "IO_upper",
+      "ordering": -1,
+      "ordering_label": "IO",
+      "octant": "upper",
+      "theta23_radians": 0.9462734405957693,
+      "sin_theta23": 0.8112421851755608,
+      "q": 0.005725225105019825,
+      "delta_radians": 3.546161476004487,
+      "delta_over_pi": 1.1287782558163315,
+      "theta13_radians": 0.037868801994684835,
+      "theta13_degrees": 2.1697225295120344,
+      "residual": 6.938893903907228e-18,
+      "residual_nu": 6.938893903907228e-18,
+      "residual_anti": 3.469446951953614e-18,
+      "method": "trf_bounded",
+      "seed_source": "grid_low_residual",
+      "nfev": 5,
+      "second_energy_GeV": 0.7,
+      "second_energy_probabilities_exact": [
+        0.004103192516490611,
+        0.003480048216039964
+      ],
+      "second_energy_max_abs_residual": 0.00010919898457443632
+    },
+    {
+      "index_in_branch": 1,
+      "branch_key": "IO_upper",
+      "ordering": -1,
+      "ordering_label": "IO",
+      "octant": "upper",
+      "theta23_radians": 0.9462734405957693,
+      "sin_theta23": 0.8112421851755608,
+      "q": 0.007338889713842927,
+      "delta_radians": 5.902272875216901,
+      "delta_over_pi": 1.8787518071359666,
+      "theta13_radians": 0.04288622569550621,
+      "theta13_degrees": 2.4571997315980094,
+      "residual": 7.806255641895632e-18,
+      "residual_nu": 7.806255641895632e-18,
+      "residual_anti": 7.806255641895632e-18,
+      "method": "trf_bounded",
+      "seed_source": "grid_low_residual",
+      "nfev": 5,
+      "second_energy_GeV": 0.7,
+      "second_energy_probabilities_exact": [
+        0.005365698578086061,
+        0.004888698879787497
+      ],
+      "second_energy_max_abs_residual": 0.001517849648321969
+    }
+  ],
+  "second_energy_discrimination": {
+    "E2_GeV": 0.7,
+    "truth_probabilities_exact": [
+      0.004036011979974669,
+      0.0033708492314655277
+    ],
+    "survivor_counts_by_threshold": {
+      "1e-10": 1,
+      "1e-08": 1,
+      "1e-06": 1,
+      "1e-04": 2,
+      "1e-03": 4,
+      "1e-02": 8
+    },
+    "survivors": {
+      "1e-10": [
+        {
+          "branch_key": "NO_lower",
+          "q": 0.01000000000000009,
+          "delta_over_pi": 0.0
+        }
+      ],
+      "1e-08": [
+        {
+          "branch_key": "NO_lower",
+          "q": 0.01000000000000009,
+          "delta_over_pi": 0.0
+        }
+      ],
+      "1e-06": [
+        {
+          "branch_key": "NO_lower",
+          "q": 0.01000000000000009,
+          "delta_over_pi": 0.0
+        }
+      ],
+      "1e-04": [
+        {
+          "branch_key": "NO_lower",
+          "q": 0.01000000000000009,
+          "delta_over_pi": 0.0
+        },
+        {
+          "branch_key": "IO_lower",
+          "q": 0.010139750657078554,
+          "delta_over_pi": 1.0928557105215635
+        }
+      ],
+      "1e-03": [
+        {
+          "branch_key": "NO_lower",
+          "q": 0.01000000000000009,
+          "delta_over_pi": 0.0
+        },
+        {
+          "branch_key": "NO_upper",
+          "q": 0.005650098633511029,
+          "delta_over_pi": 0.003492272862134176
+        },
+        {
+          "branch_key": "IO_lower",
+          "q": 0.010139750657078554,
+          "delta_over_pi": 1.0928557105215635
+        },
+        {
+          "branch_key": "IO_upper",
+          "q": 0.005725225105019825,
+          "delta_over_pi": 1.1287782558163315
+        }
+      ],
+      "1e-02": [
+        {
+          "branch_key": "NO_lower",
+          "q": 0.01000000000000009,
+          "delta_over_pi": 0.0
+        },
+        {
+          "branch_key": "NO_lower",
+          "q": 0.014938519496005014,
+          "delta_over_pi": 0.9916470387701043
+        },
+        {
+          "branch_key": "NO_upper",
+          "q": 0.005650098633511029,
+          "delta_over_pi": 0.003492272862134176
+        },
+        {
+          "branch_key": "NO_upper",
+          "q": 0.007519849955461668,
+          "delta_over_pi": 0.9883628032225816
+        },
+        {
+          "branch_key": "IO_lower",
+          "q": 0.010139750657078554,
+          "delta_over_pi": 1.0928557105215635
+        },
+        {
+          "branch_key": "IO_lower",
+          "q": 0.014572001314758151,
+          "delta_over_pi": 1.914858698960195
+        },
+        {
+          "branch_key": "IO_upper",
+          "q": 0.005725225105019825,
+          "delta_over_pi": 1.1287782558163315
+        },
+        {
+          "branch_key": "IO_upper",
+          "q": 0.007338889713842927,
+          "delta_over_pi": 1.8787518071359666
+        }
+      ]
+    },
+    "eliminated_at_1e-4_by_branch": {
+      "NO_lower": [
+        {
+          "q": 0.014938519496005014,
+          "delta_over_pi": 0.9916470387701043,
+          "residual": 0.0020007762926469433
+        }
+      ],
+      "NO_upper": [
+        {
+          "q": 0.005650098633511029,
+          "delta_over_pi": 0.003492272862134176,
+          "residual": 0.0001487253746231803
+        },
+        {
+          "q": 0.007519849955461668,
+          "delta_over_pi": 0.9883628032225816,
+          "residual": 0.0016074780062427822
+        }
+      ],
+      "IO_lower": [
+        {
+          "q": 0.014572001314758151,
+          "delta_over_pi": 1.914858698960195,
+          "residual": 0.0019407103842970959
+        }
+      ],
+      "IO_upper": [
+        {
+          "q": 0.005725225105019825,
+          "delta_over_pi": 1.1287782558163315,
+          "residual": 0.00010919898457443632
+        },
+        {
+          "q": 0.007338889713842927,
+          "delta_over_pi": 1.8787518071359666,
+          "residual": 0.001517849648321969
+        }
+      ]
+    },
+    "note": "Residuals are exact probability differences at E2=0.7 GeV; no experimental cross section, flux, or statistical sigma is modeled."
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "scope": "independent algebraic check of Omega_1..Omega_4 recursion and s13->0 limit wording",
+  "scaling_check": {
+    "eps_values": [
+      0.05,
+      0.1,
+      0.2,
+      0.4
+    ],
+    "errors_by_order": {
+      "1": [
+        0.0029645166596045215,
+        0.011801393666208268,
+        0.04638277908733523,
+        0.17339921508763173
+      ],
+      "2": [
+        3.953776993936781e-05,
+        0.00031754019887299343,
+        0.002602869952638867,
+        0.02277508249530678
+      ],
+      "3": [
+        2.468626118615824e-06,
+        3.938132055480275e-05,
+        0.0006220336304619969,
+        0.009491519227457536
+      ],
+      "4": [
+        6.450829615633056e-08,
+        1.8921566694312703e-06,
+        6.165610972693103e-05,
+        0.0021476212669001935
+      ]
+    },
+    "fitted_slopes": {
+      "1": 1.9585101982050888,
+      "2": 3.054511927748617,
+      "3": 3.9707554062545265,
+      "4": 5.009482648786919
+    },
+    "expected_slopes_O_lambda_n_plus_1": {
+      "1": 2,
+      "2": 3,
+      "3": 4,
+      "4": 5
+    },
+    "max_anti_hermitian_residual": 0.0,
+    "max_unitarity_residual_truncated_exp": 3.356589068483857e-16
+  },
+  "s13_zero_witness": {
+    "scope": "illustrative constant-density point (not a frozen acceptance point)",
+    "P_mue_at_theta13_zero": 0.0013329816964889913,
+    "P_mue_at_sin2_2theta13_0p01": 0.008198295102329067,
+    "conclusion": "P_mue at s13=0 is nonzero due to solar theta12 term; do not assert P_mue->0"
+  }
+}

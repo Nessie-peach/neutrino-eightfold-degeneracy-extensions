@@ -1,0 +1,123 @@
+{
+  "retrieved_on": "2026-12-19",
+  "page_number_convention": "PDF pages counted from 1 starting at the title page; matches pdftotext -f/-l numbering",
+  "sources": [
+    {
+      "key": "BMV02",
+      "arxiv": "hep-ph/0112119",
+      "version": "v1",
+      "version_date": "2001-12-07",
+      "title": "Breaking Eight-fold Degeneracies in Neutrino CP Violation, Mixing, and Mass Hierarchy",
+      "authors": "V. Barger, D. Marfatia, K. Whisnant",
+      "published": "Phys. Rev. D 65, 073023 (2002)",
+      "pdf_url": "https://arxiv.org/pdf/hep-ph/0112119",
+      "local_pdf": "Barger_2002.pdf",
+      "pages": 35,
+      "sha256": "a91d0565af144b48036e500f30e23adb9db5c20de12b7c6372d41827faf487a4"
+    },
+    {
+      "key": "NF6",
+      "arxiv": "2410.05380",
+      "version": "v2",
+      "version_date": "2025-10-28",
+      "title": "NuFit-6.0: Updated global analysis of three-flavor neutrino oscillations",
+      "authors": "I. Esteban, M. C. Gonzalez-Garcia, M. Maltoni, I. Martinez-Soler, J. P. Pinheiro, T. Schwetz",
+      "published": "JHEP 12 (2024) 216",
+      "pdf_url": "https://arxiv.org/pdf/2410.05380",
+      "local_pdf": "2410.05380.pdf",
+      "pages": 34,
+      "sha256": "66ff020fea48d04fe703e99559d625ed3d0bacfc36cbf619b8df16652d54194f"
+    },
+    {
+      "key": "NF7",
+      "arxiv": "2612.27390",
+      "version": "v1",
+      "version_date": "2026-12-16",
+      "title": "NuFit 7.0: global analysis of three-flavor neutrino oscillations: robustness or fragility of the mass ordering determination",
+      "authors": "I. Esteban, M. C. Gonzalez-Garcia, M. Maltoni, I. Martinez-Soler, J. P. Pinheiro, T. Schwetz",
+      "published": "preprint",
+      "pdf_url": "https://arxiv.org/pdf/2612.27390",
+      "local_pdf": "2612.27390.pdf",
+      "pages": 48,
+      "sha256": "7a502ed70cbf378070e5d2d121cab474af5bf0e05c5edeec6f89db71f8c90bbb"
+    },
+    {
+      "key": "B26",
+      "arxiv": "2612.18488",
+      "version": "v1",
+      "version_date": "2026-12-11",
+      "title": "Global fit analysis of neutrino oscillations in the JUNO era",
+      "authors": "M. Beccaria, D. V. Forero, P. Martinez-Mirave, C. A. Ternes, M. Tortola, J. W. F. Valle",
+      "published": "preprint",
+      "pdf_url": "https://arxiv.org/pdf/2612.18488",
+      "local_pdf": "2612.18488.pdf",
+      "pages": 17,
+      "sha256": "7fd16757ab9947abf1ead61a22e3c51e5f155a86eb69b51a0bba043fa5064947"
+    },
+    {
+      "key": "JUNO26",
+      "arxiv": "2609.37895",
+      "version": "v2",
+      "version_date": "2026-12-16",
+      "title": "Measurement of Neutrino Oscillation Parameters at JUNO and Indication of the Neutrino Mass Ordering",
+      "authors": "JUNO Collaboration",
+      "published": "preprint",
+      "pdf_url": "https://arxiv.org/pdf/2609.37895",
+      "local_pdf": "2609.37895.pdf",
+      "pages": 13,
+      "sha256": "92c9621f9c78c55df8bcb22a0633ee3f1e230b8f5357678d5f7df4e1ea859745"
+    },
+    {
+      "key": "ATM26",
+      "arxiv": "2610.12208",
+      "version": "v2",
+      "version_date": "2026-10-21",
+      "title": "Evidence for Normal Neutrino Ordering with Combined Atmospheric Neutrino Experiments",
+      "authors": "M. Jin, C. A. Arguelles, P. Fernandez-Menendez, I. Martinez-Soler",
+      "published": "preprint",
+      "pdf_url": "https://arxiv.org/pdf/2610.12208",
+      "local_pdf": "2610.12208.pdf",
+      "pages": 37,
+      "sha256": "65cc20a1079428340c925ea56d771a95a16b824db1cc579da8ef7acc7df0d94e"
+    },
+    {
+      "key": "T2KNOvA25",
+      "arxiv": "2510.19888",
+      "version": "v2",
+      "version_date": "2025-10-24",
+      "title": "Joint neutrino oscillation analysis from the T2K and NOvA experiments",
+      "authors": "T2K and NOvA Collaborations",
+      "published": "Nature 646, 818 (2025)",
+      "pdf_url": "https://arxiv.org/pdf/2510.19888",
+      "local_pdf": "2510.19888.pdf",
+      "pages": 25,
+      "sha256": "caec93480fea8d550e0ea5c5a3a96ca4bf3f50ac4441ed93e898158c14957dbe"
+    },
+    {
+      "key": "Dolan26",
+      "arxiv": "2612.18576",
+      "version": "v1",
+      "version_date": "2026-12-11",
+      "title": "To Precision PMNS Measurements and Beyond: the status and prospects of long-baseline neutrino oscillation experiments",
+      "authors": "S. Dolan",
+      "published": "ICHEP 2026 proceedings",
+      "pdf_url": "https://arxiv.org/pdf/2612.18576",
+      "local_pdf": "2612.18576.pdf",
+      "pages": 10,
+      "sha256": "6201ac3d40789df43d8579d29b4316a9bf443cef403790bece0a801bf917b301"
+    },
+    {
+      "key": "DUNE25",
+      "arxiv": "2503.23291",
+      "version": "v1",
+      "version_date": "2025-03-30",
+      "title": "The DUNE Science Program: Input to the European Strategy for Particle Physics - 2026 Update",
+      "authors": "DUNE Collaboration",
+      "published": "preprint",
+      "pdf_url": "https://arxiv.org/pdf/2503.23291",
+      "local_pdf": "DUNE_Science_2025.pdf",
+      "pages": 13,
+      "sha256": "6c003c2f4bd1de00546aa9476e07b00c28dda3f36b486bbf96e4b80fe52d5c11"
+    }
+  ]
+}

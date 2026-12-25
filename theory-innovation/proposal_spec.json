@@ -1,0 +1,92 @@
+{
+  "schema": "hepb-neutrino-theory-proposal-v1",
+  "lane": "Lane 5 (theory innovation design)",
+  "agent": "@basalt",
+  "status": "awaiting_user_confirmation",
+  "proposal_file": "literature/2026-10-14/neutrino-degeneracy/theory-innovation/PROPOSAL.md",
+  "new_theory_code_written": false,
+  "new_theory_run_launched": false,
+  "primary_direction": {
+    "id": "A",
+    "name": "Profile Magnus-Dyson oscillation-moment expansion",
+    "summary": "Keep the exact constant-density evolution at the column-averaged density and expand the density variation delta A(s) in the interaction picture with a Magnus series. Resum the truncated anti-Hermitian exponent to preserve unitarity. Quantify profile-induced shifts of the four-branch eight-fold degeneracy solutions.",
+    "recommended": true
+  },
+  "scope_boundary": {
+    "historical_reproduction_constants_untouched": true,
+    "historical_reproduction_targets_untouched": true,
+    "new_theory_uses_independent_config": true,
+    "does_not_replace_bmv_eq9_to_16_reproduction_acceptance": true
+  },
+  "starting_equations": {
+    "hamiltonian_mass_squared_eV2": "H(s)=U diag(0, dm21, dm31) U^dagger + A(s) diag(1,0,0), A(s)=c_A [Y_e rho](s) E_nu",
+    "evolution": "S(L)=T exp[-i kappa int_0^1 ds H(s)], kappa=2*1.267*L[km]/E_nu[GeV] in eV^-2",
+    "antineutrino": "U -> U*, A(s) -> -A(s)",
+    "split": "A(s)=Abar+delta A(s), Hbar=H_vac+diag(Abar,0,0)=W Lambda W^dagger, S=Sbar(1) U_I(1)",
+    "magnus_first_order": "Omega_1=-i kappa W[(W^dagger E_ee W)_ij F_ij]W^dagger, F_ij=int_0^1 ds delta A(s) exp(i kappa s (lambda_i-lambda_j))",
+    "magnus_second_order": "Omega_2=-(kappa^2/2) int_0^1 ds1 int_0^{s1} ds2 delta A(s1) delta A(s2) [Ehat(s1), Ehat(s2)]",
+    "truncation": "Omega^(n)=sum_{k=1}^n Omega_k; S_n=Sbar(1) exp(Omega^(n)) is exactly unitary"
+  },
+  "approximations": [
+    "three active neutrinos with standard charged-current matter potential",
+    "declared density profile A(s) known along the path",
+    "small dimensionless profile phase norms eta_1=kappa int |delta A| ds and eta_inf=kappa max |delta A|",
+    "Magnus truncation at fixed order n before exponentiation"
+  ],
+  "validity_indicators": {
+    "eta_1": "kappa * integral_0^1 |delta A(s)| ds",
+    "eta_inf": "kappa * max_s |delta A(s)|",
+    "statement": "Applicability boundary is to be measured by numerical scans; core-crossing long baselines at large eta_1 are excluded from the low-order acceptance domain."
+  },
+  "standard_limit_checks": [
+    "delta A=0 reduces to exact constant-density evolution (target <=1e-10 difference vs independent diagonalization)",
+    "A=0 and delta A=0 reduces to exact vacuum",
+    "alpha=dm21/|dm31| -> 0 continuity",
+    "s13 -> 0 gives P_mu_e -> 0 and continuous survival probabilities",
+    "L -> 0 gives S -> I",
+    "unitarity S^dagger S=I to <=1e-12 and row sums equal 1",
+    "antineutrino map U*, A->-A",
+    "delta A -> lambda delta A scaling test: error of S_n scales as O(lambda^(n+1)) for n=1..4"
+  ],
+  "acceptance_proposed": {
+    "primary_truncation_order": 4,
+    "convergence_table_orders": [1, 2, 3, 4],
+    "exact_references": {
+      "E1": "independent 3x3 Hermitian diagonalization with identical constants at constant column-averaged density",
+      "E2": "declared PREM profile exact layered propagation with layer-doubling convergence check"
+    },
+    "max_absolute_probability_error_target": 1e-6,
+    "report_relative_error": true,
+    "report_all_nine_channels": true,
+    "failure_policy": "Report achieved error without tuning; request user approval before raising truncation order or changing target.",
+    "comparators": [
+      "DMP 2016 arXiv:1604.08167 formulas implemented from paper",
+      "NuFast 2024 arXiv:2405.02400 public reference code for comparison only",
+      "our constant-density kernel and new profile kernel"
+    ],
+    "speed_protocol": "same machine, same compiler and flags where possible; report median and spread; label language differences"
+  },
+  "benchmark_points_proposed_unfrozen": {
+    "DUNE": {"L_km": 1300, "E_GeV_range_proposed": [0.5, 5.0], "channels": "all nine, appearance and disappearance separated"},
+    "T2HK": {"L_km": 295, "E_GeV_range_proposed": [0.1, 1.5], "channels": "all nine, appearance and disappearance separated"},
+    "JUNO": {"L_km": 52.5, "E_GeV_range_proposed": [0.002, 0.008], "channels": "all nine, Pbar_ee emphasized"},
+    "oscillation_parameters_options": ["NuFit-6.0 arXiv:2410.05380 Table 1", "NuFit-7.0 arXiv:2612.27390"],
+    "frozen": false
+  },
+  "pending_user_questions": [
+    "Approve direction A, or select direction B or C.",
+    "Choose the global-fit parameter table and confirm energy ranges and whether exact reference includes E1, E2, or both as primary.",
+    "If E2 is primary, approve or supply a verifiable PREM table, Y_e, path geometry, and layer convention.",
+    "Confirm n=4 as primary truncation order and the procedure if <=1e-6 is not reached.",
+    "Confirm comparator policy for DMP 2016 and NuFast 2024 and whether new theory uses independent constants or the fixed 1.27/1.52e-4 values."
+  ],
+  "citations": [
+    "Barger, Marfatia, Whisnant, hep-ph/0112119, Eqs.(4),(6)-(16) PDF pp.4-5; Appendix A PDF pp.25-28; Table IV PDF p.28",
+    "Denton, Minakata, Parke, arXiv:1604.08167, Table 3 PDF p.17",
+    "Denton, Parke, arXiv:2405.02400, Sec. III-V, Figs.1-2 PDF pp.7-8",
+    "Choubey, Lund, arXiv:2610.02107v1, abstract p.1 and discussion pp.25,32-33",
+    "Koranga, Nautiyal, arXiv:2607.10417v1, pp.1-2",
+    "Pandit, Koranga, Pant, Nautiyal, arXiv:2608.00436v2, abstract p.1",
+    "Bustamante, arXiv:2610.07159v1, abstract p.1"
+  ]
+}

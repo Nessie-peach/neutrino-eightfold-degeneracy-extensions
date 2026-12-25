@@ -1,0 +1,116 @@
+{
+  "pmns_unitarity_max": 1.1102230246251565e-16,
+  "alpha_to_zero": {
+    "description": "Set Delta m^2_21 = 0; resummed probability must reduce to BMV atmospheric term x^2 f_h^2 (both channels/orderings).",
+    "entries_compared": 960,
+    "max_abs_difference_vs_bmv": 1.5612511283791264e-17,
+    "passed": true
+  },
+  "s13_to_zero": {
+    "description": "Set sin^2(2theta13) = 0; exact two-flavor 1-2 matter block must match independent 3x3 diagonalization.",
+    "entries_compared": 960,
+    "max_abs_difference_resummed_vs_exact": 1.457167719820518e-16,
+    "max_abs_difference_original_bmv_vs_exact": 0.01686084860371992,
+    "passed": true
+  },
+  "A_to_zero": {
+    "description": "Set eta=0 (A=0), historical q=.01 and smaller q; residual scales with q ~ sin^2(2theta13) (O(s13^2) truncation) while original BMV vacuum residual is much larger.",
+    "scaling": [
+      {
+        "q_sin2_2theta13": 0.0001,
+        "max_abs_difference_resummed_vs_exact": 2.409642373829568e-06,
+        "max_abs_difference_original_bmv_vs_exact": 0.010082780952221634
+      },
+      {
+        "q_sin2_2theta13": 0.001,
+        "max_abs_difference_resummed_vs_exact": 2.5041267491490715e-05,
+        "max_abs_difference_original_bmv_vs_exact": 0.013410860286441895
+      },
+      {
+        "q_sin2_2theta13": 0.01,
+        "max_abs_difference_resummed_vs_exact": 0.00028077383163305214,
+        "max_abs_difference_original_bmv_vs_exact": 0.024647718717563993
+      }
+    ],
+    "passed": true
+  },
+  "L_to_zero": {
+    "resummed": [
+      0.0,
+      0.0
+    ],
+    "exact": [
+      1.9960353497086528e-33,
+      1.0016429804732874e-32
+    ],
+    "max_abs_difference": 1.0016429804732874e-32,
+    "passed": true
+  },
+  "antineutrino_mapping": {
+    "description": "P_bar(eta, delta) equals P_nu(-eta, -delta) for both models; exact uses U* and -A internally.",
+    "max_abs_difference_resummed": 0.0,
+    "max_abs_difference_exact": 0.0,
+    "passed": true
+  },
+  "removable_phase_singularity": {
+    "description": "Point with A_hat ~ 1 (f_h removable denominator); resummed probabilities stay finite and bounded.",
+    "E_GeV": 15.366585257912766,
+    "samples": [
+      {
+        "L_km": 100.0,
+        "ordering": 1,
+        "probabilities": [
+          3.7967724901292633e-06,
+          3.822777226014308e-06
+        ]
+      },
+      {
+        "L_km": 100.0,
+        "ordering": -1,
+        "probabilities": [
+          2.449421524968576e-06,
+          2.481437705664268e-06
+        ]
+      },
+      {
+        "L_km": 1290.0,
+        "ordering": 1,
+        "probabilities": [
+          0.0005964078664002794,
+          0.0005817095836223021
+        ]
+      },
+      {
+        "L_km": 1290.0,
+        "ordering": -1,
+        "probabilities": [
+          0.00032954072157398743,
+          0.0004488664321368519
+        ]
+      },
+      {
+        "L_km": 4000.0,
+        "ordering": 1,
+        "probabilities": [
+          0.0048160731132696035,
+          0.0016731136026404893
+        ]
+      },
+      {
+        "L_km": 4000.0,
+        "ordering": -1,
+        "probabilities": [
+          0.0005807579329937325,
+          0.005204455422687002
+        ]
+      }
+    ],
+    "passed": true
+  },
+  "eta_table_checks": {
+    "eta_300_km": 1.2844,
+    "eta_730_km": 1.2844,
+    "eta_1290_km": 1.5122409,
+    "eta_4000_km": 1.681093
+  }
+}

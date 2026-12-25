@@ -1,0 +1,194 @@
+{
+  "scope": "independent audit of option (a) 1-2 solar-matter resummation formula (s13 first-order coupling) on full rectangle, historical constants and Table IV density",
+  "implementation": "from derivation/02-solar-resummation-proposal.md: A_mue=A0+A1, P=|A0+A1|^2, anti via ahat->-ahat and delta->-delta; A1 integral uses the exact S-matrix phase J_m=exp(-i*lambda_m*T)*I_m",
+  "unapproved_extensions": "no O(s13^2) or O(alpha s13) corrections implemented",
+  "constants": {
+    "phase_constant": 1.27,
+    "matter_constant": 0.000152,
+    "dm21_eV2": 5e-05,
+    "abs_dm31_eV2": 0.003,
+    "sin2_2theta12": 0.8,
+    "sin2_2theta13": 0.01,
+    "theta23_radians": 0.7853981633974483,
+    "threshold": 0.0005
+  },
+  "limit_checks": {
+    "A_to_0": {
+      "resummed_vs_exact": 2.4748374123180136e-06,
+      "old_bmv_vs_exact": 6.48879325596505e-05
+    },
+    "alpha_to_0": {
+      "resummed_vs_exact": 4.0092510238239065e-05
+    },
+    "s13_to_0": {
+      "resummed_vs_exact": 1.2034644114589099e-17
+    },
+    "L_to_0": {
+      "resummed_probability": 0.0
+    }
+  },
+  "grid_200_continuous_delta_table_iv": {
+    "n_points": 200,
+    "fixed_eta": null,
+    "density": "Table IV eta(L)",
+    "delta_mode": "continuous analytic max",
+    "max_abs_difference_fixed_delta": 0.00035166214422917286,
+    "max_abs_difference_continuous_delta": 0.0003669098471601346,
+    "worst_fixed_delta": {
+      "abs_difference": 0.00035166214422917286,
+      "relative_difference": 0.016402872180161274,
+      "L_km": 4000.0,
+      "E_GeV": 5.073283062801746,
+      "eta": 1.681093,
+      "delta": 3.141592653589793,
+      "ordering": 1,
+      "anti": false,
+      "P_resummed": 0.021790721131380003,
+      "P_exact": 0.02143905898715083
+    },
+    "worst_continuous_delta": {
+      "abs_difference": 0.0003669098471601346,
+      "L_km": 4000.0,
+      "E_GeV": 5.264900885837934,
+      "eta": 1.681093,
+      "ordering": 1,
+      "anti": false
+    },
+    "max_relative_error_Pexact_gt_1e-12": 6.59456870148731,
+    "max_relative_error_Pexact_ge_1e-3": 0.06092962933411726,
+    "max_relative_error_Pexact_ge_1e-2": 0.026615360833837816,
+    "cell_exceed_count": 0,
+    "cell_exceed_fraction": 0.0,
+    "cell_max_abs_difference": 0.0003669098471601346,
+    "cell_worst_L_km": 4000.0,
+    "cell_worst_E_GeV": 5.264900885837934,
+    "per_channel_fixed_delta_max": {
+      "NO_nu": 0.00035166214422917286,
+      "NO_nubar": 0.00021707990041862357,
+      "IO_nu": 0.0002152994886520515,
+      "IO_nubar": 0.00035052647374230264
+    }
+  },
+  "grid_200_fixed_delta_table_iv": {
+    "n_points": 200,
+    "fixed_eta": null,
+    "density": "Table IV eta(L)",
+    "delta_mode": "4 fixed delta values",
+    "max_abs_difference_fixed_delta": 0.00035166214422917286,
+    "max_abs_difference_continuous_delta": null,
+    "worst_fixed_delta": {
+      "abs_difference": 0.00035166214422917286,
+      "relative_difference": 0.016402872180161274,
+      "L_km": 4000.0,
+      "E_GeV": 5.073283062801746,
+      "eta": 1.681093,
+      "delta": 3.141592653589793,
+      "ordering": 1,
+      "anti": false,
+      "P_resummed": 0.021790721131380003,
+      "P_exact": 0.02143905898715083
+    },
+    "worst_continuous_delta": null,
+    "max_relative_error_Pexact_gt_1e-12": 6.59456870148731,
+    "max_relative_error_Pexact_ge_1e-3": 0.06092962933411726,
+    "max_relative_error_Pexact_ge_1e-2": 0.026615360833837816,
+    "cell_exceed_count": 0,
+    "cell_exceed_fraction": 0.0,
+    "cell_max_abs_difference": 0.00035166214422917286,
+    "cell_worst_L_km": 4000.0,
+    "cell_worst_E_GeV": 5.073283062801746,
+    "per_channel_fixed_delta_max": {
+      "NO_nu": 0.00035166214422917286,
+      "NO_nubar": 0.00021707990041862357,
+      "IO_nu": 0.0002152994886520515,
+      "IO_nubar": 0.00035052647374230264
+    }
+  },
+  "grid_200_continuous_delta_fixed_eta": {
+    "n_points": 200,
+    "fixed_eta": 1.2844,
+    "density": "constant eta",
+    "delta_mode": "continuous analytic max",
+    "max_abs_difference_fixed_delta": 0.00034202888528839237,
+    "max_abs_difference_continuous_delta": 0.00034202903642836606,
+    "worst_fixed_delta": {
+      "abs_difference": 0.00034202888528839237,
+      "relative_difference": 0.003716470438530966,
+      "L_km": 3783.6271501177152,
+      "E_GeV": 0.5,
+      "eta": 1.2844,
+      "delta": 3.141592653589793,
+      "ordering": 1,
+      "anti": false,
+      "P_resummed": 0.09237259685170236,
+      "P_exact": 0.09203056796641397
+    },
+    "worst_continuous_delta": {
+      "abs_difference": 0.00034202903642836606,
+      "L_km": 3783.6271501177152,
+      "E_GeV": 0.5,
+      "eta": 1.2844,
+      "ordering": 1,
+      "anti": false
+    },
+    "max_relative_error_Pexact_gt_1e-12": 19.897098701828632,
+    "max_relative_error_Pexact_ge_1e-3": 0.04151272921540768,
+    "max_relative_error_Pexact_ge_1e-2": 0.01720036567511075,
+    "cell_exceed_count": 0,
+    "cell_exceed_fraction": 0.0,
+    "cell_max_abs_difference": 0.00034202903642836606,
+    "cell_worst_L_km": 3783.6271501177152,
+    "cell_worst_E_GeV": 0.5,
+    "per_channel_fixed_delta_max": {
+      "NO_nu": 0.00034202888528839237,
+      "NO_nubar": 0.0001872705792751589,
+      "IO_nu": 0.0002786683962470171,
+      "IO_nubar": 0.00023359162255283394
+    }
+  },
+  "grid_50_continuous_delta_table_iv": {
+    "n_points": 50,
+    "fixed_eta": null,
+    "density": "Table IV eta(L)",
+    "delta_mode": "continuous analytic max",
+    "max_abs_difference_fixed_delta": 0.0003507152697003295,
+    "max_abs_difference_continuous_delta": 0.00036667871418856457,
+    "worst_fixed_delta": {
+      "abs_difference": 0.0003507152697003295,
+      "relative_difference": 0.015994898033318456,
+      "L_km": 4000.0,
+      "E_GeV": 5.158437371109418,
+      "eta": 1.681093,
+      "delta": 3.141592653589793,
+      "ordering": 1,
+      "anti": false,
+      "P_resummed": 0.022277411455556957,
+      "P_exact": 0.021926696185856628
+    },
+    "worst_continuous_delta": {
+      "abs_difference": 0.00036667871418856457,
+      "L_km": 4000.0,
+      "E_GeV": 5.158437371109418,
+      "eta": 1.681093,
+      "ordering": 1,
+      "anti": false
+    },
+    "max_relative_error_Pexact_gt_1e-12": 1.444412539840871,
+    "max_relative_error_Pexact_ge_1e-3": 0.06324486807198373,
+    "max_relative_error_Pexact_ge_1e-2": 0.025469808757834132,
+    "cell_exceed_count": 0,
+    "cell_exceed_fraction": 0.0,
+    "cell_max_abs_difference": 0.00036667871418856457,
+    "cell_worst_L_km": 4000.0,
+    "cell_worst_E_GeV": 5.158437371109418,
+    "per_channel_fixed_delta_max": {
+      "NO_nu": 0.0003507152697003295,
+      "NO_nubar": 0.0002065005261379857,
+      "IO_nu": 0.0002152994886520515,
+      "IO_nubar": 0.0003503635446887171
+    }
+  },
+  "residual_map_csv": "solar_resummation_residual_map.csv",
+  "residual_map_svg": "solar_resummation_residual_map.svg",
+  "file_sha256_self": "fcb20230ae158936cb47e040ae6e91c2041040f3732a1edfe65ccb294cff28d3"
+}

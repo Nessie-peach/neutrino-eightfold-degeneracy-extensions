@@ -1,0 +1,74 @@
+{
+  "scope": "dense-grid and local worst-point refinement of finalized spec-05 1-2 solar-matter resummation audit; formulas/constants unchanged",
+  "grid_300": {
+    "n_points": 300,
+    "continuous_max_abs_difference": 0.0003669694087873508,
+    "continuous_exceed_count": 0,
+    "continuous_worst": {
+      "abs_difference": 0.0003669694087873508,
+      "L_km": 4000.0,
+      "E_GeV": 5.211964355876312,
+      "eta": 1.681093,
+      "ordering": 1,
+      "anti": false
+    },
+    "fixed_delta_max_abs_difference": 0.0003517354953599984,
+    "fixed_delta_exceed_count": 0,
+    "fixed_delta_worst": {
+      "abs_difference": 0.0003517354953599984,
+      "L_km": 4000.0,
+      "E_GeV": 5.022584550677764,
+      "eta": 1.681093,
+      "delta": 3.141592653589793,
+      "ordering": 1,
+      "anti": false
+    }
+  },
+  "grid_400": {
+    "n_points": 400,
+    "continuous_max_abs_difference": 0.0003669853089836162,
+    "continuous_exceed_count": 0,
+    "continuous_worst": {
+      "abs_difference": 0.0003669853089836162,
+      "L_km": 4000.0,
+      "E_GeV": 5.233927989869936,
+      "eta": 1.681093,
+      "ordering": 1,
+      "anti": false
+    },
+    "fixed_delta_max_abs_difference": 0.0003517517893180796,
+    "fixed_delta_exceed_count": 0,
+    "fixed_delta_worst": {
+      "abs_difference": 0.0003517517893180796,
+      "L_km": 4000.0,
+      "E_GeV": 5.043906082126576,
+      "eta": 1.681093,
+      "delta": 3.141592653589793,
+      "ordering": 1,
+      "anti": false
+    }
+  },
+  "local_refinement_L3600_4000_E4_7": {
+    "L_range_km": [
+      3600.0,
+      4000.0
+    ],
+    "L_count": 81,
+    "E_range_GeV": [
+      4.0,
+      7.0
+    ],
+    "E_count": 161,
+    "max_abs_difference_continuous_delta": 0.00036698356574953124,
+    "worst": {
+      "abs_difference": 0.00036698356574953124,
+      "L_km": 4000.0,
+      "E_GeV": 5.236270242254289,
+      "eta": 1.681093,
+      "ordering": 1,
+      "anti": false,
+      "delta_star_radians": 3.8610501279967413
+    }
+  },
+  "passes_threshold": true
+}

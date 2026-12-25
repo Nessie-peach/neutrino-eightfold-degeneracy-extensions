@@ -1,0 +1,16 @@
+{
+  "point": {
+    "L_km": 1290.0,
+    "E_GeV": 1.5,
+    "eta": 1.5122409,
+    "q": 0.01,
+    "delta": 0.7,
+    "ordering": 1,
+    "anti": false
+  },
+  "repeats": 1500,
+  "resummed_median_ns": 4291.0,
+  "exact_eigh_median_ns": 13584.0,
+  "speed_ratio_exact_over_resummed": 3.165695642041482,
+  "note": "Pure-Python single-thread scalar timings on this machine; includes Python overhead and is only an order-of-magnitude reference."
+}

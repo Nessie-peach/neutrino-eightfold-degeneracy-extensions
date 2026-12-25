@@ -1,0 +1,41 @@
+{
+  "scope": "limit and sample-grid validation of finalized 1-2 solar-matter resummed formula (option a)",
+  "constants": {
+    "phase_const": 1.27,
+    "matter_const": 0.000152,
+    "dm21_eV2": 5e-05,
+    "abs_dm31_eV2": 0.003,
+    "sin2_2theta12": 0.8,
+    "sin2theta12": 0.276393202250021,
+    "cos2theta12": 0.7236067977499788
+  },
+  "L_to_zero": {
+    "max_probability_at_L0": 0.0
+  },
+  "s13_to_zero": {
+    "max_resummed_vs_exact_abs_diff": 1.5959455978986625e-16
+  },
+  "alpha_to_zero": {
+    "max_alpha0_resummed_vs_exact_abs_diff": 0.0001837796214318385,
+    "note": "residual is O(s13^2) because the resummed formula keeps s13 only to first order"
+  },
+  "A_to_zero": {
+    "max_solar_term_identity_abs_diff": 4.163336342344337e-17,
+    "max_full_resummed_vs_exact_vacuum_abs_diff": 0.0003122727480891624,
+    "note": "full vs exact vacuum difference is the O(s13^2) remainder, not an identity"
+  },
+  "sample_grid": {
+    "grid": "20x20 geomspace E in [0.5,20] GeV, L in [100,4000] km, eta=1.2844 fixed, q13=0.01, theta23=pi/4, 4 deltas, NO/IO, nu/nubar",
+    "entries": 6400,
+    "max_abs_difference": 0.0002634296692749921,
+    "worst_point": {
+      "L_km": 4000.0,
+      "E_GeV": 0.5,
+      "delta": 3.141592653589793,
+      "ordering": -1,
+      "anti": false,
+      "resummed": 0.08479088955061223,
+      "exact": 0.08452745988133724
+    }
+  }
+}

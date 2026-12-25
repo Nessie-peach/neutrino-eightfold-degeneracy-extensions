@@ -1,0 +1,11 @@
+citations parsed: 240 instances, 337 page refs
+  BMV02       pdf_pages= 35 instances= 11 page_refs= 11 range=1..23
+  NF6         pdf_pages= 34 instances=  4 page_refs=  4 range=2..24
+  NF7         pdf_pages= 48 instances= 99 page_refs=127 range=2..32
+  B26         pdf_pages= 17 instances= 46 page_refs= 53 range=1..14
+  JUNO26      pdf_pages= 13 instances= 11 page_refs= 16 range=3..10
+  ATM26       pdf_pages= 37 instances= 32 page_refs= 62 range=1..12
+  T2KNOvA25   pdf_pages= 25 instances= 11 page_refs= 18 range=1..17
+  Dolan26     pdf_pages= 10 instances= 24 page_refs= 44 range=1..9
+  DUNE25      pdf_pages= 13 instances=  2 page_refs=  2 range=2..2
+all cited pages within source PDF page counts (verified by pdfinfo)

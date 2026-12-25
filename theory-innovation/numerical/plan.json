@@ -1,0 +1,7 @@
+{"plan": [
+  {"phase": "e1_e2_benchmark", "of": 1, "unit": "suite"},
+  {"phase": "limits", "of": 1, "unit": "suite"},
+  {"phase": "scaling", "of": 1, "unit": "suite"},
+  {"phase": "prem_convergence", "of": 1, "unit": "suite"},
+  {"phase": "degeneracy_shift", "of": 1, "unit": "suite"}
+]}

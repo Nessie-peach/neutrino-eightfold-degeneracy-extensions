@@ -1,0 +1,87 @@
+{
+  "status": "lane5_numerical_freeze_v1",
+  "note": "Independent new-theory constants and NuFit-7.0 (2612.27390 v1) global-fit parameters; historical reproduction constants are not used here.",
+  "fit": {
+    "source": "arXiv:2612.27390v1, Table 2 (PDF p.7, printed p.5; Table 1 in PDF is dataset labels)",
+    "variant": "with ATM-IC23",
+    "ordering_parameters": {
+      "NO": {
+        "sin2_theta12": 0.3039,
+        "sin2_theta23": 0.480,
+        "sin2_theta13": 0.02240,
+        "delta_cp_deg": 207.0,
+        "dm21_eV2": 7.451e-5,
+        "dm31_eV2": 2.514e-3,
+        "dm3l_definition": "dm31 (NO)"
+      },
+      "IO": {
+        "sin2_theta12": 0.3034,
+        "sin2_theta23": 0.553,
+        "sin2_theta13": 0.02245,
+        "delta_cp_deg": 287.0,
+        "dm21_eV2": 7.438e-5,
+        "dm32_eV2": -2.526e-3,
+        "dm31_eV2": -2.45162e-3,
+        "dm3l_definition": "dm32 (IO); dm31 = dm32 + dm21"
+      }
+    }
+  },
+  "constants": {
+    "phase_coeff": 1.267,
+    "matter_coeff_eV2_per_eta_GeV": 1.52e-4,
+    "matter_definition": "A(s) [eV^2] = matter_coeff * eta(s) * E_GeV, eta = Ye * rho/(g/cm^3)",
+    "matter_coeff_origin": "Independent Lane 5 new-theory freeze; numeric value matches the standard tree-level charged-current conversion 2*sqrt(2)*G_F*N_e rounded to 1.52e-4 [eV^2/(Ye*rho*g^-1*cm^3 * E/GeV)]. It is declared here independently and is not imported from the historical BMV reproduction configuration; all new-theory E1/E2/Magnus references use this same declared value."
+  },
+  "magnus": {
+    "primary_order": 4,
+    "orders": [1, 2, 3, 4],
+    "rk4_substeps_per_layer": 1,
+    "lambda_scaling": [0.5, 0.6, 0.7, 0.8, 0.9, 1.0],
+    "lambda_fit_min": 0.7
+  },
+  "prem_e2": {
+    "data_path": "literature/2026-10-14/neutrino-degeneracy/numerical/data/prem_obspy_92fd028.nd",
+    "provenance": "literature/2026-10-14/neutrino-degeneracy/numerical/data/PROVENANCE.md",
+    "sha256": "efd8960973133957f14fad0f98e993e0e9236b045d20dda6be61e4bb73917f45",
+    "earth_radius_km": 6371.0,
+    "geometry": "straight chord between two surface points separated by L; depth(s)=R-sqrt((R^2-(L/2)^2)+(s-L/2)^2)",
+    "ye": 0.5,
+    "n_layers": 6400,
+    "gauss_order": 4,
+    "layer_convergence_check": [3200, 6400],
+    "layer_convergence_levels": [800, 1600, 3200, 6400],
+    "n_layers_freeze_note": "Director #433 approved 6400 layers as main E2 acceptance after Prism #429 noted that 800 vs 1600 DUNE is 3.40e-6 (>1e-6) while 3200 vs 6400 is 4.08e-7 (<1e-6)."
+  },
+  "experiments": {
+    "DUNE": {
+      "L_km": 1300.0,
+      "E_min_GeV": 0.5,
+      "E_max_GeV": 5.0,
+      "n_points": 91,
+      "profile": "PREM chord (E2)"
+    },
+    "T2HK": {
+      "L_km": 295.0,
+      "E_min_GeV": 0.1,
+      "E_max_GeV": 1.5,
+      "n_points": 71,
+      "profile": "PREM chord (E2); top-layer constant density for this chord"
+    },
+    "JUNO": {
+      "L_km": 52.5,
+      "E_min_GeV": 0.002,
+      "E_max_GeV": 0.008,
+      "n_points": 61,
+      "profile": "PREM chord (E2); top-layer constant density for this chord"
+    }
+  },
+  "acceptance": {
+    "max_abs_probability_error_E1_deltaA_zero": 1e-10,
+    "max_abs_probability_error_E2_prem_profile": 1e-6,
+    "E1_E2_profile_difference_reported_separately": true,
+    "unitarity_tolerance": 1e-12,
+    "deltaA_zero_tolerance": 1e-10,
+    "n_layers_convergence_tolerance": 1e-6,
+    "primary_truncation_order": 4
+  }
+}
